@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uganda Insurer Explorer</title>
+<meta name="claude:search" content="An interactive explorer of Uganda's insurance market built from the regulator's quarterly statistics, covering life, non-life, HMO and micro-insurers. Pick a segment, quarter and insurer to see premium, growth, market share, business mix, loss and combined ratios. Charts and tables in a dashboard with tabs, like an industry statistics browser.">
+<style>
+.viz-root{color-scheme:light;--surface-1:#fcfcfb;--surface-2:#f3f2ef;--border:#e2e1dc;--text-primary:#0b0b0b;--text-secondary:#52514e;--text-muted:#8a8984;--series-1:#2a78d6;--series-2:#eb6834;--series-3:#1baf7a;--series-4:#eda100;--series-5:#e87ba4;--series-6:#008300;--series-7:#6250d6;--series-8:#e34948;--other:#b8b7b1;--grid:#ecebe7;--good-ink:#006300;--bad-ink:#b42d2c}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#1a1a19;--surface-2:#232322;--border:#34332f;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#8f8e86;--series-1:#3987e5;--series-2:#d95926;--series-3:#199e70;--series-4:#c98500;--series-5:#d55181;--series-6:#0ca30c;--series-7:#9085e9;--series-8:#e66767;--other:#5d5c57;--grid:#2c2c2a;--good-ink:#0ca30c;--bad-ink:#e66767}}
+
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#1a1a19;--surface-2:#232322;--border:#34332f;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#8f8e86;--series-1:#3987e5;--series-2:#d95926;--series-3:#199e70;--series-4:#c98500;--series-5:#d55181;--series-6:#0ca30c;--series-7:#9085e9;--series-8:#e66767;--other:#5d5c57;--grid:#2c2c2a;--good-ink:#0ca30c;--bad-ink:#e66767}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.viz-root{background:var(--surface-1);color:var(--text-primary);min-height:100vh;padding:24px clamp(12px,3vw,40px)}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:15px;margin:0 0 2px}.sub{color:var(--text-secondary);margin:0 0 16px;max-width:1100px}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:0 0 18px;padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--surface-2)}
+label{display:flex;flex-direction:column;font-size:12px;color:var(--text-secondary);gap:3px}
+select,button,input{font:inherit;padding:5px 8px;border:1px solid var(--border);border-radius:6px;background:var(--surface-1);color:var(--text-primary)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-bottom:18px}
+.tile{border:1px solid var(--border);border-radius:8px;padding:10px 12px}.tile b{display:block;font-size:22px;font-variant-numeric:tabular-nums}.tile span{color:var(--text-secondary);font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.card{border:1px solid var(--border);border-radius:8px;padding:14px;min-width:0}.note{color:var(--text-muted);font-size:12px;margin:6px 0 0}
+svg{width:100%;height:auto;display:block}svg text{fill:var(--text-secondary);font-size:11px}
+.tip{position:fixed;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:6px;padding:6px 8px;font-size:12px;box-shadow:0 2px 8px #0002;display:none;z-index:9;max-width:320px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:12px}th,td{padding:4px 6px;border-bottom:1px solid var(--border);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}th:first-child,td:first-child{text-align:left;white-space:normal;min-width:190px}
+th{color:var(--text-secondary);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--text-secondary);margin:4px 0}.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+nav.tabs{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 16px;border-bottom:1px solid var(--border)}
+nav.tabs button{border:none;border-bottom:2px solid transparent;border-radius:0;background:none;padding:8px 12px;color:var(--text-secondary);cursor:pointer}
+nav.tabs button[aria-selected=true]{color:var(--text-primary);border-bottom-color:var(--series-1);font-weight:600}
+section[hidden]{display:none}.wide{grid-column:1/-1}
+.hl td{font-weight:600;background:var(--surface-2)}.good{color:var(--good-ink)}.bad{color:var(--bad-ink)}
+.lolli{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px}
+.lp{border:1px solid var(--border);border-radius:8px;padding:12px}
+.lp h3{font-size:14px;margin:0}.lp .avg{font-size:12px;color:var(--text-secondary);margin:2px 0 8px}
+.lrow{display:grid;grid-template-columns:minmax(0,1.3fr) 4.2em minmax(0,2.4fr);align-items:center;gap:6px;height:24px;font-size:12px}
+.lrow .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}.lrow .wr{color:var(--text-muted);text-align:right;font-variant-numeric:tabular-nums}
+.lrow.dim .nm{font-weight:400;color:var(--text-secondary)}
+.track{position:relative;height:24px}.track .stem{position:absolute;top:11px;height:2px;left:0;background:color-mix(in srgb,var(--series-7) 30%,transparent);border-radius:1px}
+.track .dot{position:absolute;top:6px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--series-7);border:2px solid var(--surface-1)}
+.track .dot.over{background:var(--series-8)}.track .dot.sel{background:var(--series-2)}.track .v{position:absolute;top:4px;font-weight:700;font-size:11px;white-space:nowrap;background:var(--surface-1);padding:0 3px;border-radius:3px;z-index:1}
+.track .ref{position:absolute;top:0;bottom:0;width:0;border-left:2px solid var(--text-primary)}.track .mk{position:absolute;top:0;bottom:0;width:0;border-left:1.5px dashed var(--text-muted)}
+.axis{position:relative;height:16px;font-size:10px;color:var(--text-muted)}.axis span{position:absolute;transform:translateX(-50%)}
+details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin-top:8px}
+.flag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:10px;background:var(--surface-2);border:1px solid var(--border);color:var(--text-secondary)}
+ul.notes{margin:6px 0 0;padding-left:18px;color:var(--text-secondary);font-size:12px}
+</style>
+</head>
+<body>
+<div class="viz-root">
+<h1>Uganda Insurer Explorer</h1>
+<p class="sub">Life, non-life (general), HMO and micro-insurance business of every Ugandan insurer, rebuilt from the Insurance Regulatory Authority's quarterly industry statistics. Figures are year to date to the quarter chosen (Q4 = full year), unaudited, in UGX. Renamed and merged companies are joined into one continuous line. <span id="built"></span></p>
+
+<nav class="tabs" role="tablist" id="tabs">
+  <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+  <button role="tab" data-tab="claims" aria-selected="false">Claims by business line</button>
+  <button role="tab" data-tab="share" aria-selected="false">Market share</button>
+  <button role="tab" data-tab="mix" aria-selected="false">Business mix</button>
+  <button role="tab" data-tab="profile" aria-selected="false">Insurer profile</button>
+  <button role="tab" data-tab="uw" aria-selected="false">Underwriting result</button>
+  <button role="tab" data-tab="registry" aria-selected="false">Registered insurers</button>
+  <button role="tab" data-tab="notes" aria-selected="false">Data notes</button>
+</nav>
+
+<div class="bar" id="gbar">
+  <label>Segment<select id="seg"></select></label>
+  <label>Period (year to date)<select id="per"></select></label>
+  <label>Compare with<select id="cmp"></select></label>
+  <label>Highlight insurer<select id="ins"></select></label>
+  <label>Ratio<select id="rat">
+    <option value="lr">Loss ratio: net incurred claims ÷ net earned premium</option>
+    <option value="rlr">Risk loss ratio: net incurred claims ÷ net written premium</option>
+    <option value="cr">Combined ratio: claims + commission + expenses ÷ net earned premium</option>
+    <option value="xr">Expense ratio: commission + expenses ÷ net earned premium</option>
+  </select></label>
+  <label>Companies shown<select id="topn"><option>10</option><option>15</option><option value="99">All</option></select></label>
+</div>
+<p class="note" id="pflag" style="margin:-10px 0 14px"></p>
+
+<section id="tab-overview">
+<div class="tiles" id="tiles"></div>
+<div class="grid">
+  <div class="card">
+    <h2>Premium growth vs <span class="rname"></span></h2>
+    <p class="note" id="bubbleNote"></p>
+    <svg id="bubble" viewBox="0 0 640 420" role="img" aria-label="Bubble chart of premium growth against the chosen ratio"></svg>
+    <p class="note">Bubble size is gross premium in the chosen period. Growth compares year-to-date premium with the comparison period. Insurers with under UGX 0.5 bn of premium are left out.</p>
+    <details><summary>Table view</summary><div class="tw" id="bubbleTable"></div></details>
+  </div>
+  <div class="card">
+    <h2>Top insurers by gross premium</h2>
+    <div class="legend" id="barLegend"></div>
+    <svg id="bars" viewBox="0 0 640 420" role="img" aria-label="Gross premium of the top insurers in two periods"></svg>
+    <details><summary>Table view</summary><div class="tw" id="barTable"></div></details>
+  </div>
+  <div class="card">
+    <h2 id="marketTitle">Market gross premium by year</h2>
+    <svg id="market" viewBox="0 0 640 300" role="img" aria-label="Gross premium by year"></svg>
+    <p class="note" id="marketNote"></p>
+  </div>
+  <div class="card">
+    <h2 id="mratTitle">Market ratios by year</h2>
+    <div class="legend" id="mratLegend"></div>
+    <svg id="mrat" viewBox="0 0 640 300" role="img" aria-label="Market ratios by year"></svg>
+    <details><summary>Table view</summary><div class="tw" id="mratTable"></div></details>
+  </div>
+</div>
+</section>
+
+<section id="tab-claims" hidden>
+<p class="note" style="margin:-4px 0 12px" id="claimsNote"></p>
+<div class="lolli" id="claimsGrid"></div>
+<div class="card" style="margin-top:18px"><h2>Market <span class="rname"></span> by business line and year</h2><div class="tw" id="claimsHeat"></div></div>
+</section>
+
+<section id="tab-share" hidden><div class="grid">
+  <div class="card wide"><h2>Market share of gross premium</h2><div class="legend" id="shareLegend"></div>
+    <svg id="shareChart" viewBox="0 0 960 360" role="img" aria-label="Market share by year"></svg>
+    <p class="note">The eight largest insurers in the chosen period; the rest fold into Other. Shares are of the segment's year-to-date gross premium.</p></div>
+  <div class="card wide"><h2>Share and rank by year</h2><div class="tw" id="shareTable"></div></div>
+</div></section>
+
+<section id="tab-mix" hidden><div class="grid">
+  <div class="card wide"><h2>Market premium by business line</h2><div class="legend" id="mixLegend"></div>
+    <svg id="mixChart" viewBox="0 0 960 340" role="img" aria-label="Gross premium mix by business line and year"></svg>
+    <p class="note" id="mixNote"></p></div>
+  <div class="card wide"><h2>Each insurer's premium mix, <span class="pname"></span></h2><div class="tw" id="mixTable"></div></div>
+</div></section>
+
+<section id="tab-profile" hidden>
+<div class="bar"><label style="min-width:280px">Insurer<select id="pco"></select></label></div>
+<div class="tiles" id="profileTiles"></div>
+<div class="grid">
+  <div class="card"><h2>Gross premium by year</h2><svg id="pGwp" viewBox="0 0 640 260" role="img" aria-label="Insurer's gross premium by year"></svg></div>
+  <div class="card"><h2>Ratios against the market</h2><div class="tw" id="pRat"></div></div>
+  <div class="card"><h2>Business lines, <span class="pname"></span></h2><div class="tw" id="pLines"></div></div>
+  <div class="card"><h2>Reporting entities and history</h2><div id="pHist"></div></div>
+</div>
+</section>
+
+<section id="tab-uw" hidden><div class="grid">
+  <div class="card wide"><h2>Where each premium shilling went, <span class="pname"></span></h2>
+    <div class="legend" id="uwLegend"></div>
+    <svg id="uwChart" viewBox="0 0 960 420" role="img" aria-label="Claims, commission and expenses per 100 of net earned premium"></svg>
+    <p class="note">Each bar splits net earned premium into net incurred claims, commission and management expenses. Past the dashed 100 line the insurer made an underwriting loss before investment income. Insurers missing commission or expenses for the period are left out.</p>
+    <details><summary>Table view</summary><div class="tw" id="uwTable"></div></details></div>
+  <div class="card wide"><h2>Market underwriting result by year</h2><div class="tw" id="uwTrend"></div></div>
+</div></section>
+
+<section id="tab-registry" hidden>
+<div class="bar"><label>Search<input id="rq" type="search" placeholder="Company name"></label></div>
+<div class="tiles" id="regTiles"></div>
+<div class="card"><div class="tw" id="regTable"></div></div>
+</section>
+
+<section id="tab-notes" hidden><div class="grid">
+  <div class="card"><h2>Coverage</h2><div id="covNotes"></div></div>
+  <div class="card"><h2>Definitions</h2><ul class="notes">
+    <li>All amounts are year to date. Q4 is the full year. Growth compares the same year-to-date period.</li>
+    <li>Loss ratio = net incurred claims ÷ net earned premium (IRA's basis).</li>
+    <li>Risk loss ratio = net incurred claims ÷ net written premium, the Kenya-style measure.</li>
+    <li>Combined ratio = loss ratio + commission ÷ net earned premium + management expenses ÷ net earned premium.</li>
+    <li>Market ratios add up only insurers that report both parts of the ratio.</li>
+    <li>Life health/medical, HMO and non-life health lines are kept within their own segment.</li>
+    <li>Jubilee Health is counted in non-life throughout. IRA showed it on its own sheet in 2021–2022, so IRA's non-life totals for those quarters are lower by its premium.</li>
+    <li>AAR appears as an HMO until 2024 and as a non-life insurer from 2025. It is one line in the profile, in two segments.</li>
+  </ul></div>
+</div></section>
+
+<div class="tip" id="tip"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

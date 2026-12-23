@@ -1,0 +1,51 @@
+company_id,display_name,segment,stream_id,group,status,notes
+liberty_life,Liberty Life Assurance Uganda,life,liberty_life,Liberty,active,
+old_mutual_life,Old Mutual Life Assurance Uganda,life,old_mutual_life,Old Mutual,active,Printed as UAP Life / UAP until 2025; renamed Old Mutual (legal change approved 15 Jul 2025)
+icea_lion_life,ICEA Lion Life Assurance Uganda,life,icea_lion_life,ICEA Lion,active,Printed as ICEA until 2025
+sanlam_life,SanlamAllianz Life Insurance Uganda,life,sanlam_life,SanlamAllianz,active,Printed as Sanlam / Sanlam Life; SanlamAllianz brand from 28 Oct 2025
+jubilee_life,Jubilee Life Insurance Uganda,life,jubilee_life,Jubilee Holdings,active,Printed as Jubilee until 2024
+prudential_life,Prudential Assurance Uganda,life,prudential_life,Prudential,active,
+cic_life,CIC Africa Life Assurance Uganda,life,cic_life,CIC,active,
+nic_life,NIC Life Assurance Uganda,life,nic_life,NIC,active,
+metropolitan_life,Metropolitan Life Insurance Uganda,life,metropolitan_life,Momentum Metropolitan,exited,Last reported 2022
+britam_life,Britam Life Assurance Uganda,life,britam_life,Britam,active,New life insurer reporting from 2025
+aig,AIG Uganda,non_life,aig,AIG,exited,Last reported 2022
+apa,APA Insurance Uganda,non_life,apa,Apollo,active,
+alliance,Alliance Africa General Insurance,non_life,alliance,,active,
+britam_general,Britam Insurance Uganda,non_life,britam_general,Britam,active,
+cic_general,CIC General Insurance Uganda,non_life,cic_general,CIC,active,
+excel,Excel Insurance,non_life,excel,,active,
+fico,First Insurance Company (FICO),non_life,fico,,active,Last reported 2024
+ga_insurance,GA Insurance Uganda,non_life,ga_insurance,,active,
+goldstar,Goldstar Insurance,non_life,goldstar,,active,
+icea_lion_general,ICEA Lion General Insurance Uganda,non_life,icea_lion_general,ICEA Lion,active,Printed as ICEA / ICEA General until 2023
+sanlam_general,Sanlam General Insurance Uganda,non_life,sanlamallianz_general,SanlamAllianz,merged,Merged with Jubilee Allianz General in Aug 2025 to form SanlamAllianz General
+jubilee_allianz_general,Jubilee Allianz General Insurance Uganda,non_life,sanlamallianz_general,SanlamAllianz,merged,Printed as Jubilee until 2022 then Jubilee Allianz; merged into SanlamAllianz General Aug 2025
+sanlamallianz_general,SanlamAllianz General Insurance Uganda,non_life,sanlamallianz_general,SanlamAllianz,active,Reports from Q3 2025 after the Sanlam General / Jubilee Allianz merger
+jubilee_health,Jubilee Health Insurance Uganda,non_life,jubilee_health,Jubilee Holdings,active,Health insurer; shown on its own IRA sheet in 2021-2022
+liberty_general,Liberty General Insurance Uganda,non_life,liberty_general,Liberty,active,
+lion_assurance,Lion Assurance,non_life,lion_assurance,,exited,Reported in 2017 only
+mua,MUA Insurance Uganda,non_life,mua,MUA,active,
+mayfair,Mayfair Insurance Uganda,non_life,mayfair,,active,
+mirai_general,Mirai General Insurance,non_life,mirai_general,,active,New from 2025
+nic_general,NIC General Insurance (National Insurance Corporation),non_life,nic_general,NIC,active,Printed as National Insurance in 2018-2020
+nova,Nova Insurance,non_life,nova,,exited,Last reported 2019
+old_mutual_general,Old Mutual General Insurance Uganda,non_life,old_mutual_general,Old Mutual,active,Printed as UAP / UAP General until 2025
+pax,Pax Insurance,non_life,pax,,active,
+phoenix,Phoenix of Uganda Assurance,non_life,phoenix,,exited,Last reported 2019
+rio,Rio Insurance,non_life,rio,,exited,Last reported 2023
+swico,Statewide Insurance (SWICO),non_life,swico,,active,
+tamini,Tamini Insurance,non_life,tamini,,active,New in 2026
+transafrica,TransAfrica Assurance,non_life,transafrica,,active,
+aar_insurance,AAR Insurance Uganda,non_life,aar,AAR,active,AAR moved from HMO to non-life insurer in 2025
+aar_hmo,AAR Health Services (HMO),hmo,aar,AAR,converted,Became AAR Insurance (non-life) in 2025
+case_medcare,Case Med Care,hmo,case_medcare,,active,
+international_air_ambulance,International Air Ambulance,hmo,international_air_ambulance,,exited,
+international_medical_link,International Medical Link,hmo,international_medical_link,,exited,
+st_catherines,St Catherine's Hospital / Medicare,hmo,st_catherines,,exited,
+kimc,Kampala International Medical Centre,hmo,kimc,,exited,
+gmi,GMI (micro-insurer),micro,gmi,,active,
+edge_micro,Edge Micro Insurance,micro,edge_micro,,active,
+core_micro,Core Micro Insurance,micro,core_micro,,active,
+padre_pio,Padre Pio Micro Insurance,micro,padre_pio,,active,
+turaco,Turaco Micro Insurance,micro,turaco,,active,
