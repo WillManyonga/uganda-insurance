@@ -1,6 +1,6 @@
 segment,period,measure,sum_of_insurers,printed_total,diff_pct,note,status
 hmo,2018Q2,commission,2770596250.0,2770596250.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2018Q2,management_expenses,4239403309.0,4239403309.000001,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2018Q2,management_expenses,4239403309.0,4239403309.0000005,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2018Q3,ceded_premium,119735000.0,119735000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2018Q3,commission,3060075000.0,3060075000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2018Q3,gross_premium,49542880453.0,49542880453.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -31,7 +31,7 @@ hmo,2019Q3,commission,4610500170.0,4610500170.0,0.0,IRA's printed Total row is n
 hmo,2019Q3,gross_premium,55892647569.0,55892647569.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2019Q3,management_expenses,7017807584.0,7017807584.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2019Q3,net_earned_premium,50974294181.0,50974294181.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2019Q3,net_incurred_claims,41397208277.0,41397208277.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2019Q3,net_incurred_claims,41397208277.0,41397208276.99999,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2019Q3,net_premium,55646933569.0,55646933569.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2019Q3,underwriting_result,-377265434.0,-377265433.9999999,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2019Q4,ceded_premium,328000000.0,328000000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -41,73 +41,73 @@ hmo,2019Q4,management_expenses,11302880696.0,11302880696.0,0.0,IRA's printed Tot
 hmo,2019Q4,net_earned_premium,76214566290.0,76214566290.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2019Q4,net_incurred_claims,59701642956.0,59701642956.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2019Q4,net_premium,75943534776.0,75943534776.00002,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2019Q4,underwriting_result,911580778.0,911580778.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2019Q4,underwriting_result,911580778.0,911580778.0000001,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q1,ceded_premium,3670890343.66,3670890343.66,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q1,commission,1680842826.0,1680842826.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q1,gross_premium,24384139885.07,24384139885.07,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q1,management_expenses,2968993448.9500003,2968993448.9500003,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q1,net_earned_premium,17263017184.0,17263017184.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q1,net_incurred_claims,14759428249.190002,14759428249.19,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2020Q1,net_premium,20713249541.41,20713249541.41,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2020Q2,ceded_premium,4383373296.47,4383373296.47,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2020Q1,net_premium,20713249541.409996,20713249541.41,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2020Q2,ceded_premium,4383373296.469999,4383373296.469999,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q2,commission,3410097356.73,3410097356.73,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q2,gross_premium,37067245532.41,37067245532.41,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q2,management_expenses,6164720656.570001,6164720656.570001,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2020Q2,net_earned_premium,33329193892.54,33329193892.54,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2020Q2,net_incurred_claims,21021631856.559998,21021631856.56,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2020Q2,net_premium,32683872235.940002,32683872235.94,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2020Q2,net_earned_premium,33329193892.54,33329193892.539997,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2020Q2,net_incurred_claims,21021631856.559998,21021631856.559998,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2020Q2,net_premium,32683872235.94,32683872235.94,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q3,ceded_premium,6390870827.289999,6430678827.289999,-0.6190326257791923,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",explained
 hmo,2020Q3,commission,2669907322.13,5109248322.13,-47.743637541247175,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",explained
-hmo,2020Q3,gross_premium,32177577197.43,55901292197.43,-42.4385806972288,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",explained
-hmo,2020Q3,management_expenses,5999219214.030001,9020506214.03,-33.49354158529214,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",explained
-hmo,2020Q3,net_earned_premium,24874580441.585,48558487441.58499,-48.773980096664495,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",explained
+hmo,2020Q3,gross_premium,32177577197.429996,55901292197.43,-42.438580697228815,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",explained
+hmo,2020Q3,management_expenses,5999219214.03,9020506214.03,-33.49354158529215,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",explained
+hmo,2020Q3,net_earned_premium,24874580441.584995,48558487441.58499,-48.7739800966645,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",explained
 hmo,2020Q3,net_incurred_claims,14345391331.77,30767483331.77,-53.374830248279736,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",explained
-hmo,2020Q3,underwriting_result,3688150831.1749964,6195142831.174995,-40.467057311163124,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",explained
+hmo,2020Q3,underwriting_result,3688150831.174996,6195142831.174995,-40.46705731116313,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",explained
 hmo,2020Q4,ceded_premium,7851741791.570001,7851741791.570001,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q4,commission,6983698135.8,6983698135.799999,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q4,gross_premium,73668931869.13,73668931869.13,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q4,management_expenses,13327132175.85,13327132175.85,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2020Q4,net_earned_premium,67275338475.887505,67275338475.88751,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2020Q4,net_earned_premium,67275338475.887505,67275338475.887505,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q4,net_incurred_claims,43407041953.25,43407041953.25,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2020Q4,net_premium,65817190077.56,65817190077.560005,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2021Q1,ceded_premium,3410777910.32,3410777910.32,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2021Q1,ceded_premium,3410777910.3199997,3410777910.3199997,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q1,commission,997718371.87,997718371.87,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2021Q1,gross_premium,17668063968.530006,17668063968.530003,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2021Q1,management_expenses,2212486198.014815,2212486198.0148144,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2021Q1,gross_premium,17668063968.530003,17668063968.530003,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2021Q1,management_expenses,2212486198.0148144,2212486198.0148144,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q1,net_earned_premium,9752957447.532503,9752957447.532503,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2021Q1,net_incurred_claims,6383242167.46,6383242167.46,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2021Q1,net_premium,14257286058.210005,14257286058.210005,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2021Q1,net_incurred_claims,6383242167.460001,6383242167.46,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2021Q1,net_premium,14257286058.210003,14257286058.210003,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q1,underwriting_result,2150809887.1876884,2150809887.1876884,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2021Q2,ceded_premium,4180802351.08,4180802351.08,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2021Q2,ceded_premium,4180802351.0800004,4180802351.0800004,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q2,commission,4264845327.9700003,4264845327.97,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2021Q2,gross_premium,25124206453.310005,25124206453.31,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2021Q2,gross_premium,25124206453.31,25124206453.31,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q2,management_expenses,4860426558.247596,4860426558.247595,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q2,net_earned_premium,30276695525.1325,30276695525.132496,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q2,net_incurred_claims,23034553272.660263,23034553272.66026,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2021Q2,net_premium,20943404102.23,20943404102.23,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2021Q2,underwriting_result,1411738860.5946403,1411738860.5946405,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2021Q2,net_premium,20943404102.230003,20943404102.229996,4.440892098500626e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2021Q2,underwriting_result,1411738860.5946405,1411738860.5946405,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q3,ceded_premium,6852248843.749999,6852248843.749999,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2021Q3,commission,3286268584.9300003,3286268584.93,2.220446049250313e-14,"Includes insurers IRA left out of this table, filled from its Summary or Expenses sheet",ok
+hmo,2021Q3,commission,3286268584.93,3286268584.9299994,2.220446049250313e-14,"Includes insurers IRA left out of this table, filled from its Summary or Expenses sheet",ok
 hmo,2021Q3,gross_premium,35904822685.34,35904822685.340004,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q3,management_expenses,6089976374.483429,6089976374.483429,0.0,"Includes insurers IRA left out of this table, filled from its Summary or Expenses sheet",ok
 hmo,2021Q3,net_earned_premium,25264694534.0625,25264694534.0625,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2021Q3,net_incurred_claims,19255255509.96,19255255509.96,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2021Q3,net_incurred_claims,19255255509.960003,19255255509.96,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q3,net_premium,29052573841.59,29052573841.59,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2021Q3,underwriting_result,-1049935061.74093,-1049935061.7409302,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2021Q3,underwriting_result,-1049935061.7409301,-1049935061.7409302,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q4,ceded_premium,8209109000.0,8209109000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2021Q4,commission,4172112975.0,4172112975.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2021Q4,commission,4172112975.0,4172112974.9999995,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q4,gross_premium,41048795949.0,41048795949.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q4,management_expenses,7390054766.0,7390054766.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q4,net_earned_premium,30972450284.0,30972450284.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2021Q4,net_incurred_claims,24146472164.0,24146472164.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2021Q4,net_incurred_claims,24146472164.0,24146472163.999996,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q4,net_premium,32839686949.0,32839686949.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2021Q4,underwriting_result,-2747329621.0,-2747329621.0000005,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q1,ceded_premium,2778561551.49,2778561551.49,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2022Q1,commission,1917439244.6799998,1068746654.84,79.41008151899722,"Includes insurers IRA left out of this table, filled from its Summary or Expenses sheet",explained
-hmo,2022Q1,gross_premium,14898179739.25,14898179739.25,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2022Q1,commission,1917439244.6799998,1068746654.8399999,79.41008151899722,"Includes insurers IRA left out of this table, filled from its Summary or Expenses sheet",explained
+hmo,2022Q1,gross_premium,14898179739.25,14898179739.249998,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q1,management_expenses,3477217605.8000035,1896549368.400002,83.34442876820604,"Includes insurers IRA left out of this table, filled from its Summary or Expenses sheet",explained
-hmo,2022Q1,net_earned_premium,10501380690.160435,10501380690.160437,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2022Q1,net_incurred_claims,470261925629.0,470261925629.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2022Q1,net_earned_premium,10501380690.160435,10501380690.160435,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2022Q1,net_incurred_claims,470261925628.99994,470261925628.99994,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q1,net_premium,12119618187.76,12119618187.759998,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q1,underwriting_result,958242030.7304308,-1479753355.3981292,-164.75687500452497,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
 hmo,2022Q2,ceded_premium,3308097000.0,3308097000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -115,55 +115,55 @@ hmo,2022Q2,commission,2206474825.0,2206474825.0,0.0,IRA's printed Total row is n
 hmo,2022Q2,gross_premium,21969943163.0,21969943163.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q2,management_expenses,4045448764.0,4045448764.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q2,net_earned_premium,20810314127.0,20810314127.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2022Q2,net_incurred_claims,14079173769.0,14079173769.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2022Q2,net_incurred_claims,14079173769.0,14079173769.000002,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q2,net_premium,18661846163.0,18661846163.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q2,underwriting_result,783434769.0,-1479753355.3981292,-152.94360483401076,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
 hmo,2022Q3,ceded_premium,6131207340.74,6131207340.74,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2022Q3,commission,3326145130.74,3144005611.74,5.793231358108097,"Includes insurers IRA left out of this table, filled from its Summary or Expenses sheet",explained
-hmo,2022Q3,gross_premium,33042464981.475,33042464981.475,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2022Q3,commission,3326145130.7399993,3144005611.74,5.793231358108075,"Includes insurers IRA left out of this table, filled from its Summary or Expenses sheet",explained
+hmo,2022Q3,gross_premium,33042464981.475,33042464981.474995,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q3,management_expenses,6201054939.83,6201054939.83,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2022Q3,net_earned_premium,26004872196.115356,26004872196.11536,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2022Q3,net_earned_premium,26004872196.115356,26004872196.115356,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q3,net_incurred_claims,20632705055.43,20632705055.43,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2022Q3,net_premium,26911257640.735,26911257640.735,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2022Q3,net_premium,26911257640.734997,26911257640.734997,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q3,underwriting_result,-3431790560.884643,-3431790560.884643,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q4,ceded_premium,7213904940.72,7213904940.72,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q4,commission,4275168482.0,785201000.0,444.46803837488744,"Includes insurers IRA left out of this table, filled from its Summary or Expenses sheet",explained
-hmo,2022Q4,gross_premium,38287515143.369995,38287515143.37,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2022Q4,gross_premium,38287515143.369995,38287515143.369995,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q4,management_expenses,7665902853.69,7665902853.69,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q4,net_earned_premium,31100422880.066868,31100422880.066868,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2022Q4,net_incurred_claims,25289439763.74,25289439763.74,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2022Q4,net_premium,31073610202.65,31073610202.65,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2022Q4,net_incurred_claims,25289439763.739994,25289439763.739994,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2022Q4,net_premium,31073610202.649994,31073610202.649994,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2022Q4,underwriting_result,-5563360066.883127,-5563360066.883127,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q1,ceded_premium,9242337315.26,9242337315.26,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2023Q1,commission,1211300359.1499999,1211300359.15,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2023Q1,gross_premium,16570066099.28,16570066099.28,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2023Q1,management_expenses,1908113565.1299996,1908113565.13,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2023Q1,net_earned_premium,9428474401.029999,9428474401.03,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2023Q1,net_incurred_claims,-1926043514.4299998,-1926043514.43,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2023Q1,commission,1211300359.1499999,1211300359.1499999,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2023Q1,gross_premium,16570066099.279999,16570066099.279999,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2023Q1,management_expenses,1908113565.1299996,1908113565.1299996,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2023Q1,net_earned_premium,9428474401.029999,9428474401.029999,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2023Q1,net_incurred_claims,-1926043514.4299994,-1926043514.4299996,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q1,net_premium,7327728784.019997,7327728784.019998,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2023Q1,underwriting_result,11738178151.7,11738178151.7,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2023Q1,underwriting_result,11738178151.699999,11738178151.699999,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q2,ceded_premium,10845009727.551,10845009727.551,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2023Q2,commission,2497926085.8900003,2497926085.8900003,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2023Q2,commission,2497926085.8900003,2497926085.89,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q2,gross_premium,27323048068.239998,27323048068.24,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2023Q2,management_expenses,4178609826.61,4178609826.61,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2023Q2,management_expenses,4178609826.6099997,4178609826.6099997,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q2,net_earned_premium,23098074755.5,23098074755.500004,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q2,net_incurred_claims,2315394054.8900013,2315394054.8900013,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q2,net_premium,16478038340.689,16478038340.689,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2023Q2,underwriting_result,14106143788.11,14106143788.11,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2023Q2,underwriting_result,14106143788.109999,14106143788.109999,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q3,ceded_premium,19438431606.66,19438431606.66,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q3,commission,3686313404.07,3686313404.07,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2023Q3,gross_premium,41742900235.328995,41742900235.329,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2023Q3,gross_premium,41742900235.329,41742900235.329,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q3,management_expenses,6083324022.449999,6083324022.449998,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q3,net_earned_premium,24161720505.3489,24161720505.3489,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q3,net_incurred_claims,6968408910.215004,6968408910.215003,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q3,net_premium,22304468628.669,22304468628.669003,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2023Q3,underwriting_result,10682603561.693947,10682603561.693949,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2023Q3,underwriting_result,10682603561.693947,10682603561.693947,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q4,ceded_premium,25684924000.0,25684924000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q4,commission,5179974603.6,5179974603.6,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q4,gross_premium,56361377541.079,56361377541.079,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q4,management_expenses,8231528773.3,8231528773.299999,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q4,net_earned_premium,30659621046.724,30659621046.724,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2023Q4,net_incurred_claims,13446419650.961508,13446419650.961508,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2023Q4,net_incurred_claims,13446419650.96151,13446419650.96151,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q4,net_premium,30676453541.079002,30676453541.079,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2023Q4,underwriting_result,9789983018.86253,9789983018.86253,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2024Q1,ceded_premium,9348929429.0,9348929429.0,0.0,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
@@ -190,18 +190,18 @@ hmo,2024Q3,gross_premium,51248104717.0,51248104716.99999,2.220446049250313e-14,I
 hmo,2024Q3,management_expenses,7436108000.0,7436108000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2024Q3,net_earned_premium,24161720505.3489,24161720505.3489,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2024Q3,net_incurred_claims,16081248268.0,16081248268.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2024Q3,net_premium,28904277537.0,28904277537.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2024Q3,net_premium,28904277537.0,28904277536.999996,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2024Q4,ceded_premium,30886682004.0,30886682004.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2024Q4,commission,7212167053.0,7212167053.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2024Q4,gross_claims,49653619582.0,49653619582.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2024Q4,gross_premium,69895998142.0,69895998141.99998,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2024Q4,management_expenses,9870457585.0,9870457585.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2024Q4,management_expenses,9870457585.0,9870457584.999998,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2024Q4,net_earned_premium,33822456286.0,33822456286.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2024Q4,net_incurred_claims,21079432140.0,21079432140.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2024Q4,net_premium,39009316138.0,39009316138.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2025Q1,ceded_premium,9796369574.820002,9796369574.820002,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2025Q1,ceded_premium,9796369574.82,9796369574.82,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2025Q1,commission,2001326088.97,2001326088.97,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-hmo,2025Q1,gross_claims,13969884264.21,13969884264.21,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+hmo,2025Q1,gross_claims,13969884264.21,13969884264.210001,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2025Q1,gross_premium,24946528266.129997,24946528266.13,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2025Q1,management_expenses,2797485321.25,2797485321.25,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2025Q1,net_earned_premium,7361893640.34,7361893640.339999,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -267,7 +267,7 @@ life,2017Q3,gross_premium,120993785952.0,120993785952.0,0.0,IRA's printed Total 
 life,2017Q3,net_earned_premium,104583508685.0,104583508685.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2017Q3,net_incurred_claims,29734246797.0,29734246797.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2017Q3,net_premium,104583508685.0,104583508685.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2017Q4,ceded_premium,22806335113.0,22806335113.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2017Q4,ceded_premium,22806335113.0,22806335112.999996,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2017Q4,commission,25451867498.0,25451867498.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2017Q4,gross_premium,170099052920.0,170099052920.00003,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2017Q4,management_expenses,50841719048.0,50841719048.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -282,12 +282,12 @@ life,2018Q2,net_earned_premium,87172820440.0,87172820440.0,0.0,IRA's printed Tot
 life,2018Q2,net_incurred_claims,46421441000.0,46421441000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2018Q2,net_premium,87172820440.0,87172820440.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2018Q3,ceded_premium,20121693790.0,20121693790.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2018Q3,commission,26168725560.0,26168725560.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2018Q3,commission,26168725560.0,26168725560.000004,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2018Q3,gross_premium,150901897000.0,150901897000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2018Q3,management_expenses,46729930710.0,46729930710.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2018Q3,net_earned_premium,130780203210.0,130780203210.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2018Q3,net_earned_premium,130780203210.0,130780203210.00002,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2018Q3,net_incurred_claims,61212147000.0,61212147000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2018Q3,net_premium,130780203210.0,130780203210.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2018Q3,net_premium,130780203210.0,130780203210.00002,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2018Q4,ceded_premium,31095492130.0,31095492130.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2018Q4,gross_premium,220613988180.0,220613988180.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2018Q4,net_earned_premium,189518496050.0,189518496050.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -313,7 +313,7 @@ life,2019Q3,management_expenses,69033409000.0,69033409000.0,0.0,IRA's printed To
 life,2019Q3,net_earned_premium,173062107000.0,173062107000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2019Q3,net_incurred_claims,44279338000.0,44279338000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2019Q3,net_premium,173062107000.0,173062107000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2019Q4,ceded_premium,33202849881.0,33202849881.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2019Q4,ceded_premium,33202849881.0,33202849880.999996,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2019Q4,gross_premium,269233463939.0,269233463939.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2019Q4,net_earned_premium,236030614058.0,236030614058.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2019Q4,net_incurred_claims,59761439605.0,59761439605.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -323,12 +323,12 @@ life,2020Q1,gross_premium,84470089417.0,84470089417.0,0.0,IRA's printed Total ro
 life,2020Q1,net_earned_premium,74156191897.0,74156191897.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2020Q1,net_incurred_claims,20409784477.0,20409784477.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2020Q1,net_premium,74156191897.0,74156191897.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2020Q2,ceded_premium,15107101158.369999,15107101158.37,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2020Q2,ceded_premium,15107101158.369999,15107101158.369999,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2020Q2,gross_premium,149658729347.44476,149658729347.44476,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2020Q2,net_earned_premium,134551628189.07477,134551628189.07475,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2020Q2,net_incurred_claims,48138404887.75,48138404887.75,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2020Q2,net_premium,134551628189.07477,134551628189.07478,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2020Q3,gross_premium,237589907545.04477,237589907545.0448,-1.1102230246251565e-14,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",ok
+life,2020Q3,gross_premium,237589907545.04477,237589907545.04477,0.0,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",ok
 life,2020Q3,net_incurred_claims,82154673201.0,82154673200.99998,2.220446049250313e-14,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",ok
 life,2020Q3,net_premium,212158394183.28476,212158394183.2848,-1.1102230246251565e-14,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",ok
 life,2020Q4,ceded_premium,56373080916.1,56373080916.100006,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -338,20 +338,20 @@ life,2020Q4,management_expenses,88581088962.81,88581088962.81,0.0,IRA's printed 
 life,2020Q4,net_earned_premium,267854259812.33478,267854259812.33475,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2020Q4,net_incurred_claims,105525377671.23999,105525377671.24,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2020Q4,net_premium,267854259812.33478,267854259812.3348,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2021Q1,ceded_premium,9411596304.963179,9411596304.96318,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2021Q1,ceded_premium,9411596304.963179,9411596304.963179,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2021Q1,gross_premium,89821569900.04681,89821569900.04681,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2021Q1,management_expenses,31571520521.32737,31571520521.32737,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2021Q1,net_earned_premium,80409973595.08362,80409973595.08362,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2021Q1,net_incurred_claims,92162254211.40196,92162254211.40196,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2021Q1,net_earned_premium,80409973595.08363,80409973595.08362,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2021Q1,net_incurred_claims,92162254211.40195,92162254211.40195,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2021Q1,net_premium,80409973595.08362,80409973595.08362,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2021Q2,ceded_premium,19129892198.37686,19129892198.37686,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2021Q2,commission,28683994401.57228,28683994401.57228,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2021Q2,gross_premium,183715710524.92355,183715710524.92355,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2021Q2,commission,28683994401.572277,28683994401.57228,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2021Q2,gross_premium,183715710524.92355,183715710524.92352,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2021Q2,management_expenses,47202089533.1916,47202089533.19159,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2021Q2,net_earned_premium,164585818326.5467,164585818326.5467,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2021Q2,net_incurred_claims,75360378701.2651,75360378701.2651,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2021Q2,net_premium,164585818326.5467,164585818326.54666,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2021Q3,ceded_premium,30177131971.6427,30177131971.642693,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2021Q3,ceded_premium,30177131971.6427,30177131971.642696,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2021Q3,commission,42525345415.6399,42525345415.6399,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2021Q3,gross_premium,291610739027.2948,291610739027.29474,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2021Q3,management_expenses,58107858763.66542,58107858763.66542,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -367,15 +367,15 @@ life,2021Q4,net_incurred_claims,175197472000.0,175197472000.0,0.0,IRA's printed 
 life,2021Q4,net_premium,348760628140.0,348760628140.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2022Q1,ceded_premium,13582247778.1794,13582247778.1794,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2022Q1,commission,16526710138.628798,16526710138.628798,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2022Q1,gross_premium,121857359385.86444,121857359385.86444,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2022Q1,management_expenses,26571429777.316517,26571429777.31652,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2022Q1,gross_premium,121857359385.86444,121857359385.86446,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2022Q1,management_expenses,26571429777.316517,26571429777.316517,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2022Q1,net_earned_premium,108275111607.68504,108275111607.68504,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2022Q1,net_incurred_claims,46934258396.6075,46934258396.60751,-3.3306690738754696e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2022Q1,net_incurred_claims,46934258396.6075,46934258396.607506,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2022Q1,net_premium,108275111607.68504,108275111607.68506,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2022Q2,ceded_premium,24992948679.462486,24992948679.462486,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2022Q2,commission,34038605095.853615,34038605095.85362,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2022Q2,ceded_premium,24992948679.462482,24992948679.462486,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2022Q2,commission,34038605095.85362,34038605095.85362,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2022Q2,gross_premium,242735931735.9681,242735931735.9681,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2022Q2,management_expenses,58734175080.7511,58734175080.75112,-4.440892098500626e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2022Q2,management_expenses,58734175080.7511,58734175080.75111,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2022Q2,net_earned_premium,217742983056.50565,217742983056.50568,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2022Q2,net_incurred_claims,75118768692.20049,75118768692.20049,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2022Q2,net_premium,217742983056.50565,217742983056.5056,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -383,23 +383,23 @@ life,2022Q3,ceded_premium,36407846075.136795,36407846075.13679,2.220446049250313
 life,2022Q3,commission,52881548734.614746,52881548734.61474,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2022Q3,gross_premium,351268275632.0116,351268275632.0116,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2022Q3,management_expenses,89782328641.01762,89782328641.01764,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2022Q3,net_earned_premium,314505019505.87476,314505019505.8748,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2022Q3,net_incurred_claims,134743275727.79541,134743275727.79544,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2022Q3,net_earned_premium,314505019505.87476,314505019505.87476,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2022Q3,net_incurred_claims,134743275727.79541,134743275727.79543,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2022Q3,net_premium,314860429556.87476,314860429556.8748,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2022Q4,ceded_premium,49448658183.884735,49448658183.884735,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2022Q4,commission,72052370539.44229,72052370539.4423,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2022Q4,gross_premium,501743138469.9502,501743138469.9501,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2022Q4,management_expenses,122276867925.27222,122276867925.2722,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2022Q4,net_earned_premium,452294480286.0655,452294480286.0655,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2022Q4,net_incurred_claims,194378986759.84113,194378986759.8412,-3.3306690738754696e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2022Q4,gross_premium,501743138469.9502,501743138469.95013,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2022Q4,management_expenses,122276867925.27222,122276867925.27222,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2022Q4,net_earned_premium,452294480286.0655,452294480286.0654,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2022Q4,net_incurred_claims,194378986759.84113,194378986759.84116,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2022Q4,net_premium,452294480286.0654,452294480286.0654,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2023Q1,ceded_premium,15409454191.229765,15409454191.229765,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2023Q1,commission,20567711852.66431,20567711852.664307,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2023Q1,commission,20567711852.664307,20567711852.664307,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2023Q1,gross_premium,147338204423.90686,147338204423.90683,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2023Q1,management_expenses,32702852937.16633,32702852937.16633,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2023Q1,net_earned_premium,131928750232.67708,131928750232.6771,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2023Q1,net_incurred_claims,57927879831.017586,57927879831.01758,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2023Q1,net_premium,131928750232.6771,131928750232.6771,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2023Q1,management_expenses,32702852937.16633,32702852937.166325,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2023Q1,net_earned_premium,131928750232.67708,131928750232.67708,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2023Q1,net_incurred_claims,57927879831.01758,57927879831.01758,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2023Q1,net_premium,131928750232.6771,131928750232.67708,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2023Q2,ceded_premium,24470354210.0,24470354210.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2023Q2,commission,42009400000.0,42009400000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2023Q2,gross_premium,290972791920.0,290972791920.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -409,7 +409,7 @@ life,2023Q2,net_incurred_claims,120459370000.0,120459370000.0,0.0,IRA's printed 
 life,2023Q2,net_premium,266502437710.0,266502437710.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2023Q3,ceded_premium,40938794978.94449,40938794978.944496,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2023Q3,commission,63597728000.0,63597728000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2023Q3,gross_premium,443161478816.87787,443161478816.8778,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2023Q3,gross_premium,443161478816.87787,443161478816.87787,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2023Q3,management_expenses,104105172000.0,104105172000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2023Q3,net_earned_premium,402222683837.93335,402222683837.93335,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2023Q3,net_incurred_claims,163216222683.62,163216222683.62,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -419,7 +419,7 @@ life,2023Q4,commission,84970558348.02382,84970558348.02382,0.0,IRA's printed Tot
 life,2023Q4,gross_premium,606635394991.743,606635394991.743,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2023Q4,management_expenses,141402577146.47,141402577146.47,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2023Q4,net_earned_premium,551694278829.5331,551694278829.5331,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2023Q4,net_incurred_claims,252899073250.76,252899073250.76,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2023Q4,net_incurred_claims,252899073250.76,252899073250.75998,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2023Q4,net_premium,551694278829.5331,551694278829.5331,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2024Q1,ceded_premium,17807443888.439175,17807443888.43917,2.220446049250313e-14,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
 life,2024Q1,commission,24231179538.85456,24231179538.85456,0.0,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
@@ -431,8 +431,8 @@ life,2024Q1,net_incurred_claims,75582453011.08571,75582453011.08571,0.0,IRA prin
 life,2024Q1,net_premium,154454936176.78223,154454936176.78223,0.0,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
 life,2024Q1,underwriting_result,0.0,0.0,,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
 life,2024Q2,ceded_premium,41582167515.05786,41582167515.05786,0.0,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
-life,2024Q2,commission,44014176894.80439,44014176894.804405,-3.3306690738754696e-14,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
-life,2024Q2,gross_claims,187225364984.0894,187225364984.08945,-3.3306690738754696e-14,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
+life,2024Q2,commission,44014176894.80439,44014176894.8044,-2.220446049250313e-14,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
+life,2024Q2,gross_claims,187225364984.08942,187225364984.08942,0.0,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
 life,2024Q2,gross_premium,357805701971.62573,357805701971.62573,0.0,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
 life,2024Q2,management_expenses,79468305079.90009,79468305079.90009,0.0,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
 life,2024Q2,net_earned_premium,313466810669.07874,313466810669.07874,0.0,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
@@ -444,73 +444,73 @@ life,2024Q3,commission,69525687326.531,69525687326.53099,2.220446049250313e-14,I
 life,2024Q3,gross_claims,284770901910.45337,284770901910.45337,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2024Q3,gross_premium,551437328694.2689,551437328694.2689,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2024Q3,management_expenses,116259305382.9751,116259305382.9751,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2024Q3,net_earned_premium,466762078684.71893,466762078684.7189,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2024Q3,net_earned_premium,466762078684.71893,466762078684.71893,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2024Q3,net_incurred_claims,250062767602.05338,250062767602.05338,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2024Q3,net_premium,471780413533.719,310472528292.6985,51.95560654852762,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
 life,2024Q4,ceded_premium,100197625683.14285,88714509516.14285,12.943898613236971,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
-life,2024Q4,commission,93052666418.80002,93052666418.8,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2024Q4,commission,93052666418.80002,93052666418.80002,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2024Q4,gross_claims,378312445557.24,378312445557.24,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2024Q4,gross_premium,742938044590.48,742938044590.4801,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2024Q4,management_expenses,162501712089.75378,162501712089.7538,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2024Q4,net_earned_premium,635465453462.3372,635465453462.3372,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2024Q4,net_incurred_claims,305642476661.4345,305642476661.4345,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2024Q4,net_premium,642740418907.3372,1349138765256.6873,-52.35920607580724,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
-life,2025Q1,ceded_premium,26713099024.6852,23986524322.16024,11.36711040709628,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
+life,2025Q1,ceded_premium,26713099024.6852,23986524322.160236,11.367110407096304,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
 life,2025Q1,commission,25264078020.688465,25264078020.68846,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2025Q1,gross_claims,95784563941.76,95784563941.76,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2025Q1,gross_claims,95784563941.76,95784563941.76001,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q1,gross_premium,215946949843.06,215946949843.06,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q1,management_expenses,37465905826.291595,37465905826.29159,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q1,net_earned_premium,189233849819.3748,189233849819.3748,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q1,net_incurred_claims,107673134546.37,107673134546.37,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2025Q1,net_premium,189233850818.37482,389521578589.95966,-51.41890431246765,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
-life,2025Q2,ceded_premium,46582281373.014465,46582281373.01447,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2025Q1,net_premium,189233850818.37482,389521578589.9597,-51.41890431246766,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
+life,2025Q2,ceded_premium,46582281373.014465,46582281373.014465,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q2,commission,51993837600.32985,51938459600.32986,0.1066223381019249,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q2,gross_claims,216522768581.35,216522768581.35,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2025Q2,gross_premium,403051871111.73,403051871111.7301,-3.3306690738754696e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2025Q2,management_expenses,84873018607.32014,3691649690254.54,-97.70094603419784,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
+life,2025Q2,gross_premium,403051871111.73,403051871111.73004,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2025Q2,management_expenses,84873018607.32014,3691649690254.5396,-97.70094603419784,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
 life,2025Q2,net_earned_premium,356559764946.7156,356425612946.7156,0.03763814808113164,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q2,net_incurred_claims,185099511176.35,185099511176.35,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q2,net_premium,356469589738.7156,731420987741.4456,-51.26341796132241,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
 life,2025Q3,ceded_premium,58093891343.00748,58093891343.007484,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q3,commission,78442915963.47565,78387537963.47565,0.07064643365353174,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q3,gross_claims,339662649103.87,339662649103.87,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2025Q3,gross_premium,638986646724.2747,638986646724.2747,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2025Q3,gross_premium,638986646724.2745,638986646724.2747,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q3,management_expenses,130221182001.51102,5905446341205.528,-97.79489687184376,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
 life,2025Q3,net_earned_premium,580907036380.2671,580772884380.2671,0.023098874552851534,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q3,net_incurred_claims,312577093423.3752,312577093423.3752,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2025Q3,net_premium,580892755381.2672,1177726895582.1665,-50.6767861411432,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
+life,2025Q3,net_premium,580892755381.2672,1177726895582.1663,-50.67678614114318,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
 life,2025Q4,ceded_premium,158600434956.0,158600434956.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q4,commission,114222029741.60315,114019926741.60316,0.1772523503352108,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q4,gross_claims,559836816908.45,559821649908.45,0.0027092557071561885,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q4,gross_premium,979727968856.34,979727968856.34,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2025Q4,management_expenses,197511066956.41998,197511066956.42,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2025Q4,management_expenses,197511066956.41998,197511066956.41998,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q4,net_earned_premium,821127533900.34,820366279900.34,0.09279440399383443,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q4,net_incurred_claims,448322309743.11005,448307142743.11,0.003383171614723679,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2025Q4,net_premium,821127533900.34,1749778270433.68,-53.07248079513385,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
-life,2026Q1,ceded_premium,43204677072.24368,43204677072.24368,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2026Q1,ceded_premium,43204677072.243675,43204677072.24368,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2026Q1,commission,30104855110.0,29850050110.0,0.8536166574629522,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
 life,2026Q1,gross_claims,144425956048.74738,144383706048.74738,0.029262304699217978,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2026Q1,gross_premium,273468578470.91046,273468578470.91043,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2026Q1,management_expenses,48674016758.0,48674016758.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2026Q1,management_expenses,48674016757.99999,48674016757.99999,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2026Q1,net_earned_premium,229661353397.66678,229394401397.66675,0.11637250010181344,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2026Q1,net_incurred_claims,117989826341.0,117913341341.0,0.06486543348713791,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2026Q1,net_premium,230263901398.66675,482210576095.5772,-52.24826811906611,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
+life,2026Q1,net_incurred_claims,117989826341.0,117913341340.99998,0.06486543348713791,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2026Q1,net_premium,230263901398.66678,482210576095.5772,-52.2482681190661,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
 life,2026Q2,ceded_premium,80639502785.35995,80639502785.35995,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2026Q2,commission,60792093402.515,60343437402.51499,0.7435042140660597,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
 life,2026Q2,gross_claims,281224662544.42,281026460544.42,0.07052787827026563,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2026Q2,gross_premium,524137536033.9,524137536033.9,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2026Q2,management_expenses,106268031689.06543,106268031689.06544,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2026Q2,net_earned_premium,442677520482.54004,441995113482.54,0.15439243086270427,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2026Q2,gross_premium,524137536033.89996,524137536033.9,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2026Q2,management_expenses,106268031689.06543,106268031689.06543,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2026Q2,net_earned_premium,442677520482.54004,441995113482.54004,0.15439243086268206,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2026Q2,net_incurred_claims,244246106437.32,243923992437.32,0.13205507042639564,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2026Q2,net_premium,443498033248.54004,935219339396.44,-52.57817983803038,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
+life,2026Q2,net_premium,443498033248.54004,935219339396.4402,-52.578179838030394,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
 life,2026Q3,ceded_premium,123978078741.11736,123978078741.11736,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2026Q3,commission,96371669976.64,95665213976.64,0.7384669626856244,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
-life,2026Q3,gross_claims,435862392321.83997,435515518321.84,0.07964676008251903,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+life,2026Q3,commission,96371669976.64,95665213976.63998,0.7384669626856466,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
+life,2026Q3,gross_claims,435862392321.83997,435515518321.83997,0.07964676008254123,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2026Q3,gross_premium,789198483812.495,789198483812.495,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2026Q3,management_expenses,162433895402.6463,162433895402.6463,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2026Q3,net_earned_premium,665220405246.7776,662413627246.7776,0.42371984581084376,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 life,2026Q3,net_incurred_claims,367987641005.7145,367310152005.71454,0.18444603186176245,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-life,2026Q3,net_premium,665114190071.3777,1412654104618.2727,-52.917406469356145,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
+life,2026Q3,net_premium,665114190071.3776,1412654104618.2727,-52.917406469356166,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
 micro,2017Q4,net_earned_premium,0.0,0.0,,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2018Q4,ceded_premium,5797995.999999999,5797995.999999999,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2018Q4,gross_premium,24315675.000000004,24315675.000000004,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -541,7 +541,7 @@ micro,2020Q1,ceded_premium,10546377.0,10546377.0,0.0,IRA's printed Total row is 
 micro,2020Q1,gross_premium,73764972.0,73764972.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2020Q1,net_earned_premium,78900798.0,78900798.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2020Q1,net_incurred_claims,12661898.0,12661898.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2020Q1,net_premium,63218595.0,63218595.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2020Q1,net_premium,63218594.99999999,63218594.99999999,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2020Q2,ceded_premium,14052906.0,14052906.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2020Q2,gross_premium,207754936.0,207754936.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2020Q2,net_earned_premium,105861369.0,105861369.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -567,30 +567,30 @@ micro,2021Q2,ceded_premium,12866985.0,12866985.0,0.0,IRA's printed Total row is 
 micro,2021Q2,commission,0.0,0.0,,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q2,gross_premium,335378043.0,335378043.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q2,management_expenses,378022815.0,378022815.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2021Q2,net_earned_premium,322511058.0,322511058.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2021Q2,net_earned_premium,322511057.99999994,322511057.99999994,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q2,net_incurred_claims,134251768.0,134251768.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q2,net_premium,322511058.0,322511058.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q3,ceded_premium,29524736.0,29524736.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q3,commission,3027850.0,3027850.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q3,gross_premium,504994887.0,504994887.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2021Q3,management_expenses,276817367.0,276817367.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2021Q3,management_expenses,276817367.0,276817366.99999994,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q3,net_earned_premium,475470151.0,475470151.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q3,net_incurred_claims,204143827.0,204143827.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q3,net_premium,475470151.0,475470151.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q4,ceded_premium,34835369.0,34835369.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q4,commission,8859493.0,8859493.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q4,gross_premium,657263187.0,657263187.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2021Q4,management_expenses,389716262.0,389716262.0000001,-3.3306690738754696e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2021Q4,management_expenses,389716262.0,389716262.00000006,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q4,net_earned_premium,622427818.0,622427818.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q4,net_incurred_claims,310094652.0,310094652.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2021Q4,net_premium,622427818.0000001,622427818.0000001,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2022Q1,ceded_premium,5560483.0,5560483.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2022Q1,commission,1415542.0,1415542.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2022Q1,gross_premium,135139517.0,135139517.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2022Q1,management_expenses,237724884.0,237724884.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2022Q1,management_expenses,237724884.0,237724884.00000003,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2022Q1,net_earned_premium,0.0,0.0,,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2022Q1,net_incurred_claims,89794029.0,89794029.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2022Q1,net_premium,129579034.0,129579034.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2022Q1,net_premium,129579033.99999999,129579033.99999999,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2022Q2,ceded_premium,8361299.000000001,8361299.000000001,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2022Q2,commission,2044206.0,2044206.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2022Q2,gross_premium,317366094.0,317366094.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -630,10 +630,10 @@ micro,2023Q3,ceded_premium,7392849.0,7392849.0,0.0,IRA's printed Total row is no
 micro,2023Q3,commission,14660788.0,14660788.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2023Q3,gross_premium,630342921.0,630342921.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2023Q3,management_expenses,330165462.0,330165462.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2023Q3,net_earned_premium,438642072.0,438642072.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2023Q3,net_earned_premium,438642072.00000006,438642072.00000006,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2023Q3,net_incurred_claims,184308000.0,184308000.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2023Q3,net_premium,622950071.9999999,622950071.9999999,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2023Q4,ceded_premium,58442404.0,58442404.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2023Q4,ceded_premium,58442404.0,58442403.99999999,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2023Q4,commission,4915246.0,4915246.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2023Q4,gross_premium,888531953.334235,888531953.3342348,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2023Q4,management_expenses,474347353.35013497,474347353.35013497,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -647,13 +647,13 @@ micro,2024Q1,gross_premium,211011227.0,211011227.0,0.0,IRA printed insurer total
 micro,2024Q1,management_expenses,86289664.0,86289663.99999999,2.220446049250313e-14,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
 micro,2024Q1,net_earned_premium,162023493.0,162023493.0,0.0,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
 micro,2024Q1,net_incurred_claims,80360758.0,80360758.0,0.0,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
-micro,2024Q1,net_premium,190891607.0,190891607.0,0.0,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
+micro,2024Q1,net_premium,190891607.00000003,190891607.00000003,0.0,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
 micro,2024Q1,underwriting_result,0.0,0.0,,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
 micro,2024Q2,ceded_premium,38658300.0,38658300.0,0.0,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
 micro,2024Q2,commission,46624002.0,46624002.0,0.0,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
 micro,2024Q2,gross_claims,91519787.0,91519787.0,0.0,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
 micro,2024Q2,gross_premium,613065045.0,613065044.9999999,2.220446049250313e-14,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
-micro,2024Q2,management_expenses,284750797.0,284750797.0,0.0,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
+micro,2024Q2,management_expenses,284750797.0,284750796.99999994,2.220446049250313e-14,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
 micro,2024Q2,net_earned_premium,574406745.0,574406745.0,0.0,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
 micro,2024Q2,net_incurred_claims,50526566.0,50526566.0,0.0,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
 micro,2024Q2,net_premium,574406745.0,574406744.9999999,2.220446049250313e-14,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
@@ -667,13 +667,13 @@ micro,2024Q3,net_earned_premium,899543804.0,899543804.0,0.0,IRA's printed Total 
 micro,2024Q3,net_incurred_claims,117240735.0,117240735.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2024Q3,net_premium,1048958594.0,1048958593.9999998,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2024Q4,ceded_premium,124826982.0,124826982.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2024Q4,commission,125375092.0,125375092.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2024Q4,gross_claims,396909474.0,396909474.0000001,-3.3306690738754696e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2024Q4,commission,125375092.0,125375091.99999999,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2024Q4,gross_claims,396909474.0,396909474.00000006,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2024Q4,gross_premium,1487370261.0,1487370261.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2024Q4,management_expenses,612303227.0,612303227.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2024Q4,net_earned_premium,1229882116.0,1229882116.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2024Q4,net_incurred_claims,368957501.0,368957501.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2024Q4,net_premium,1362543279.0,1362543279.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2024Q4,net_premium,1362543279.0,1362543278.9999998,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q1,ceded_premium,162122282.0,162122282.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q1,commission,75032845.0,75032845.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q1,gross_claims,45821879.0,45821879.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -690,22 +690,22 @@ micro,2025Q2,management_expenses,232950192.0,232950192.0,0.0,IRA's printed Total
 micro,2025Q2,net_earned_premium,1234662511.0,1234662511.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q2,net_incurred_claims,259774261.0,259774261.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q2,net_premium,1777793511.0,1777793511.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2025Q3,ceded_premium,986749998.0,986749998.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2025Q3,ceded_premium,986749998.0,986749997.9999999,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q3,commission,191487096.0,191487096.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q3,gross_claims,415385852.0,415385852.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q3,gross_premium,2879160894.0,2879160894.0000005,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q3,management_expenses,647171326.0,647171326.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2025Q3,net_earned_premium,2156606189.0,2156606189.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2025Q3,net_earned_premium,2156606189.0,2156606189.0000005,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q3,net_incurred_claims,506890527.0,506890527.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q3,net_premium,1892410896.0,1892410896.0000005,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2025Q4,ceded_premium,1421467914.0,1421467914.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2025Q4,ceded_premium,1421467914.0,1421467913.9999998,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q4,commission,829460526.0,829460526.0000001,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2025Q4,gross_claims,1299808157.0,1299808157.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2025Q4,gross_claims,1299808157.0,1299808157.0000002,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q4,gross_premium,7333997957.0,7333997957.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q4,management_expenses,1210638749.0,1210638749.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q4,net_earned_premium,5035338060.0,5035338060.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2025Q4,net_incurred_claims,1401544381.0,1401544381.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-micro,2025Q4,net_premium,5912530043.000001,5912530043.000001,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+micro,2025Q4,net_premium,5912530043.0,5912530043.000001,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2026Q1,ceded_premium,275117503.0,275117503.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2026Q1,commission,645880292.0,645880292.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 micro,2026Q1,gross_claims,341502296.0,341502296.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -743,13 +743,13 @@ non_life,2017Q3,gross_premium,403413772780.0,403413772780.0,0.0,IRA's printed To
 non_life,2017Q3,net_earned_premium,202821802876.0,202821802876.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2017Q3,net_incurred_claims,82145514515.0,82145514515.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2017Q3,net_premium,235738190604.0,235738190604.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2017Q3,underwriting_result,11382756406.0,11382756406.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2017Q4,ceded_premium,194755216457.0,194755216457.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2017Q3,underwriting_result,11382756406.0,11382756406.000002,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2017Q4,ceded_premium,194755216457.0,194755216457.00003,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2017Q4,commission,56039203054.0,56039203054.00001,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2017Q4,gross_premium,471544844829.0,471544844829.00006,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2017Q4,management_expenses,102484149831.0,102484149831.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2017Q4,net_earned_premium,255754285656.0,255754285656.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2017Q4,net_incurred_claims,111934761320.0,111934761320.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2017Q4,net_incurred_claims,111934761320.0,111934761320.00002,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2017Q4,net_premium,276789628372.0,276789628372.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2017Q4,underwriting_result,12674325530.0,12674325530.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2018Q2,ceded_premium,121088469908.0,121088469908.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -757,7 +757,7 @@ non_life,2018Q2,commission,37670474817.0,37670474817.0,0.0,IRA's printed Total r
 non_life,2018Q2,gross_premium,310062578781.0,310062578781.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2018Q2,management_expenses,72684136645.0,72684136645.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2018Q2,net_earned_premium,157777611582.0,157777611582.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2018Q2,net_incurred_claims,62901330332.0,62901330332.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2018Q2,net_incurred_claims,62901330332.0,62901330331.99999,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2018Q2,net_premium,188974108873.0,188974108873.00003,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2018Q2,underwriting_result,15784783214.0,15784783214.000002,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2018Q3,ceded_premium,185473933439.0,185473933439.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -771,7 +771,7 @@ non_life,2018Q3,underwriting_result,28488826450.0,28488826450.0,0.0,IRA's printe
 non_life,2018Q4,ceded_premium,251241149674.0,251241149674.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2018Q4,gross_premium,569275500141.0,569275500140.9999,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2018Q4,net_earned_premium,309132945159.0,309132945159.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2018Q4,net_incurred_claims,122699927465.0,122699927465.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2018Q4,net_incurred_claims,122699927465.0,122699927464.99998,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2018Q4,net_premium,318034350467.0,318034350467.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2018Q4,underwriting_result,32076642133.0,32076642133.000004,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2019Q1,ceded_premium,72027356674.23,70275210674.23001,2.493263247722277,IRA printed insurer totals only (no business-line split) for Q1 2019.,explained
@@ -780,7 +780,7 @@ non_life,2019Q1,gross_premium,195918682706.0,190763360706.0,2.70246968858201,IRA
 non_life,2019Q1,management_expenses,34318390602.0,31710888602.0,8.222733940781302,IRA printed insurer totals only (no business-line split) for Q1 2019.,explained
 non_life,2019Q1,net_earned_premium,84002958494.062,81406081494.062,3.190028253834365,IRA printed insurer totals only (no business-line split) for Q1 2019.,explained
 non_life,2019Q1,net_incurred_claims,30129526444.9,28681134444.9,5.049981557677019,IRA printed insurer totals only (no business-line split) for Q1 2019.,explained
-non_life,2019Q1,net_premium,123891326031.77002,120488150031.77,2.824490208458408,IRA printed insurer totals only (no business-line split) for Q1 2019.,explained
+non_life,2019Q1,net_premium,123891326031.77002,120488150031.76999,2.824490208458408,IRA printed insurer totals only (no business-line split) for Q1 2019.,explained
 non_life,2019Q1,underwriting_result,3156378245.1619997,4340320245.162,-27.277756781189076,IRA printed insurer totals only (no business-line split) for Q1 2019.,explained
 non_life,2019Q2,ceded_premium,140893260673.0,140893260673.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2019Q2,commission,41005865797.0,41005865797.00001,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -788,12 +788,12 @@ non_life,2019Q2,gross_premium,336121588357.0,336121588356.99994,2.22044604925031
 non_life,2019Q2,management_expenses,70806627635.0,70806627634.99998,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2019Q2,net_earned_premium,169527322510.0,169527322509.99997,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2019Q2,net_incurred_claims,73748293061.0,73748293060.99998,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2019Q2,net_premium,195228327684.0,195228327684.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2019Q2,net_premium,195228327684.0,195228327683.99994,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2019Q2,underwriting_result,13612477229.0,13612477228.999998,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2019Q3,ceded_premium,212524057579.0,212524057579.00003,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2019Q3,commission,61181441206.0,61181441206.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2019Q3,gross_claims,152252795964.0,152252795964.00003,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2019Q3,gross_premium,490526342043.0,490526342043.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2019Q3,gross_premium,490526342043.0,490526342043.00006,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2019Q3,management_expenses,108429271116.0,108429271116.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2019Q3,net_earned_premium,249125971291.0,249125971291.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2019Q3,net_incurred_claims,114202199724.0,114202199724.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -807,25 +807,25 @@ non_life,2019Q4,net_earned_premium,338704349790.1658,338704349790.1658,0.0,IRA's
 non_life,2019Q4,net_incurred_claims,148951895180.78882,148951895180.7888,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2019Q4,net_premium,344139868468.30225,344139868468.3022,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2019Q4,underwriting_result,25015718983.6355,25015718983.635506,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2020Q1,ceded_premium,95610414849.79965,95610414849.79964,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2020Q1,commission,29334355912.0,29334355912.0,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2020Q1,gross_premium,215188434151.76996,215188434151.77,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2020Q1,ceded_premium,95610414849.79965,95610414849.79965,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2020Q1,commission,29334355912.0,29334355911.999996,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2020Q1,gross_premium,215188434151.76996,215188434151.76996,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2020Q1,management_expenses,36417079505.58056,36417079505.58055,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2020Q1,net_earned_premium,95555742555.74406,95555742555.74408,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2020Q1,net_earned_premium,95555742555.74406,95555742555.74406,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2020Q1,net_incurred_claims,38521532009.93631,38521532009.93631,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2020Q1,net_premium,119578019301.9703,119578019301.9703,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2020Q1,underwriting_result,14137583612.969141,14137583612.96914,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2020Q1,underwriting_result,14137583612.969143,14137583612.969141,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2020Q2,ceded_premium,163030492124.65347,163030492124.6535,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2020Q2,commission,41635841497.351234,41635841497.351234,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2020Q2,gross_premium,347610152445.6609,347610152445.6609,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2020Q2,management_expenses,64994259398.01732,64994259398.01731,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2020Q2,management_expenses,64994259398.01731,64994259398.01731,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2020Q2,net_earned_premium,176046147359.4599,176046147359.45987,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2020Q2,net_incurred_claims,70102420937.07582,70102420937.07582,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2020Q2,net_premium,184579660321.00742,184579660321.00745,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2020Q2,net_premium,184579660321.00742,184579660321.00742,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2020Q2,underwriting_result,38702862724.96384,38702862724.96385,-4.440892098500626e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2020Q3,ceded_premium,235622941421.82867,235622941421.8286,2.220446049250313e-14,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",ok
 non_life,2020Q3,net_earned_premium,264003257456.7506,264003257456.75064,-1.1102230246251565e-14,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",ok
-non_life,2020Q3,net_incurred_claims,112566488323.49179,112566488323.4918,-1.1102230246251565e-14,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",ok
+non_life,2020Q3,net_incurred_claims,112566488323.49179,112566488323.49179,0.0,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",ok
 non_life,2020Q3,net_premium,289233887583.86475,289233887583.8648,-2.220446049250313e-14,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",ok
 non_life,2020Q3,underwriting_result,35754246917.874146,35754246917.874146,0.0,"IRA published only a narrative report for Q3 2020: life, HMO and micro come from the Q3 2021 workbook's prior-year column (totals only); non-life is missing because that sheet printed no prior year.",ok
 non_life,2020Q4,ceded_premium,296371007104.05,296371007104.05,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -835,14 +835,14 @@ non_life,2020Q4,management_expenses,145244591371.53293,145244591371.53293,0.0,IR
 non_life,2020Q4,net_earned_premium,351574309237.83026,351574309237.8303,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2020Q4,net_incurred_claims,151697281816.41696,151697281816.41696,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2020Q4,net_premium,365659603544.969,365659603544.969,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2020Q4,underwriting_result,38642745191.90526,38642745191.90527,-4.440892098500626e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2020Q4,underwriting_result,38642745191.90526,38642745191.905266,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2021Q1,ceded_premium,107459199931.62878,107459199931.6288,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2021Q1,gross_premium,235840726820.43082,235840726820.43085,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2021Q1,management_expenses,36821133397.61123,36821133397.61122,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2021Q1,net_earned_premium,95295517745.48186,95295517745.48184,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2021Q1,net_earned_premium,95295517745.48186,95295517745.48183,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2021Q1,net_incurred_claims,46475945176.37083,46475945176.37082,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2021Q1,net_premium,128381526888.80202,128381526888.80202,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2021Q1,underwriting_result,8353102660.434189,8353102660.434187,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2021Q1,underwriting_result,8353102660.434188,8353102660.434187,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2021Q2,ceded_premium,190131878660.02493,190131878660.02487,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2021Q2,commission,51030761064.54198,51030761064.54198,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2021Q2,gross_premium,390930687930.9257,390930687930.92566,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -851,16 +851,16 @@ non_life,2021Q2,net_earned_premium,191178752816.3687,191178752816.3687,0.0,IRA's
 non_life,2021Q2,net_incurred_claims,99712434334.5909,99712434334.5909,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2021Q2,net_premium,200798809270.9008,200798809270.9008,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2021Q2,underwriting_result,8718645455.470608,8718645455.470612,-4.440892098500626e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2021Q3,ceded_premium,276606586429.66394,240606102963.0344,14.96241492767143,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
+non_life,2021Q3,ceded_premium,276606586429.66394,240606102963.03442,14.962414927671407,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2021Q3,commission,75071399148.06401,1145773269.45,6452.0291971988645,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2021Q3,gross_premium,583969233397.2169,528763618597.217,10.4405093047925,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2021Q3,management_expenses,113673445173.1973,6913305710.868,1544.2704825637609,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2021Q3,net_earned_premium,286596371701.2252,270497935824.7047,5.951408031059069,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2021Q3,net_incurred_claims,150286515186.65988,134567431190.59784,11.681194964476905,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2021Q3,net_premium,307362646967.55304,288157515634.18243,6.664803203589398,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2021Q3,underwriting_result,1810527818.2586923,7490017193.118211,-75.82745444266543,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2021Q4,ceded_premium,298831359293.25,298831359293.25,0.0,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,ok
-non_life,2021Q4,commission,92993676128.33,92993676128.33,0.0,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,ok
+non_life,2021Q3,net_premium,307362646967.553,288157515634.18243,6.664803203589376,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
+non_life,2021Q3,underwriting_result,1810527818.2586918,7490017193.118211,-75.82745444266543,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
+non_life,2021Q4,ceded_premium,298831359293.25,298831359293.24994,2.220446049250313e-14,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,ok
+non_life,2021Q4,commission,92993676128.33,92993676128.32999,2.220446049250313e-14,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,ok
 non_life,2021Q4,gross_premium,664717814659.54,664717814659.5399,2.220446049250313e-14,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,ok
 non_life,2021Q4,management_expenses,147138930996.27,147138930996.27,0.0,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,ok
 non_life,2021Q4,net_earned_premium,359133210730.65,359133210730.65,0.0,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,ok
@@ -869,54 +869,54 @@ non_life,2021Q4,net_premium,365886455366.29,365886455366.29,0.0,IRA's non-life t
 non_life,2021Q4,underwriting_result,17113043574.655178,17113043574.655178,0.0,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,ok
 non_life,2022Q1,ceded_premium,134571437668.52983,118979996135.52985,13.10425452967725,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q1,commission,29780902618.081097,56106859.0,52978.89828243833,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2022Q1,gross_premium,275555085618.1469,251568252491.0469,9.534920598915274,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
+non_life,2022Q1,gross_premium,275555085618.1469,251568252491.04694,9.534920598915253,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q1,management_expenses,47734604526.770706,1714118343.2099998,2684.790485199461,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2022Q1,net_earned_premium,114535324178.97687,108623098819.02689,5.442880404102746,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2022Q1,net_incurred_claims,61554665265.382225,55003435783.57845,11.910582290860594,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
+non_life,2022Q1,net_earned_premium,114535324178.97687,108623098819.02687,5.442880404102768,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
+non_life,2022Q1,net_incurred_claims,61554665265.38223,55003435783.57845,11.910582290860594,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q1,net_premium,140983647949.61707,132588256355.51706,6.331926993284331,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2022Q1,underwriting_result,1239875897.735742,426685891.7995341,190.58282018807918,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2022Q2,ceded_premium,215588012158.80603,193026228503.35605,11.688454895681556,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2022Q2,commission,58434668640.47623,2896852613.24,1917.1778285647633,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
+non_life,2022Q1,underwriting_result,1239875897.7357426,426685891.79953414,190.5828201880792,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
+non_life,2022Q2,ceded_premium,215588012158.806,193026228503.35605,11.688454895681533,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
+non_life,2022Q2,commission,58434668640.47623,2896852613.2400002,1917.1778285647629,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q2,gross_premium,446606185054.29956,406368280274.8496,9.90183208990496,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q2,management_expenses,79178072464.43513,2198808907.6100006,3500.95287000169,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q2,net_earned_premium,203201693402.6656,191053040665.6656,6.35878533765899,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q2,net_incurred_claims,107224222691.58542,94267320011.34389,13.744851003170911,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2022Q2,net_premium,231018172895.49353,213342051771.4936,8.285343174130745,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
+non_life,2022Q2,net_premium,231018172895.49353,213342051771.49356,8.285343174130766,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q2,underwriting_result,5414284649.564047,5571577724.655585,-2.823133461738825,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q3,ceded_premium,350136869993.55774,308331464259.5577,13.558592158083393,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q3,commission,91465774069.42036,4758084826.580005,1822.3233171142037,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q3,gross_premium,696601307334.8694,632285298513.3192,10.171991816475124,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2022Q3,management_expenses,121679939216.32063,4798308164.181335,2435.8925490580928,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
+non_life,2022Q3,management_expenses,121679939216.32063,4798308164.1813345,2435.892549058093,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q3,net_earned_premium,311158424739.5047,292345478593.60474,6.435176024067135,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q3,net_incurred_claims,165176602328.1261,144989926238.4951,13.92281285558128,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q3,net_premium,346464437341.31165,323953834253.76166,6.948707101863416,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2022Q3,underwriting_result,7561856843.355111,10225645727.847492,-26.05007992050895,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
+non_life,2022Q3,underwriting_result,7561856843.355112,10225645727.847492,-26.05007992050894,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q4,ceded_premium,458227418744.55774,405299301059.5576,13.059020222001937,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q4,commission,118866660016.98596,5899678748.211025,1914.798857531526,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q4,gross_premium,896547651514.8256,815119778153.4556,9.989681951508267,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q4,management_expenses,165854493545.53394,3736067427.000004,4339.279985873065,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2022Q4,net_earned_premium,419915397669.25183,394135611414.28186,6.54084165662272,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2022Q4,net_incurred_claims,218236814731.24503,191383961264.632,14.030879750410662,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
+non_life,2022Q4,net_earned_premium,419915397669.2518,394135611414.28186,6.540841656622698,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
+non_life,2022Q4,net_incurred_claims,218236814731.24503,191383961264.63202,14.03087975041064,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
 non_life,2022Q4,net_premium,438320232770.2679,409820477093.898,6.95420489441283,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,explained
-non_life,2022Q4,underwriting_result,13691642124.415203,13708927084.82512,-0.12608543544629924,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,ok
+non_life,2022Q4,underwriting_result,13691642124.415203,13708927084.825119,-0.12608543544628814,IRA's non-life total excludes Jubilee Health (printed on its own sheet); kept in non-life here,ok
 non_life,2023Q1,ceded_premium,169478135699.16156,169478135699.1615,4.440892098500626e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q1,commission,37720622392.23937,37720622392.23938,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q1,gross_premium,309784620227.15344,309784620227.15344,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2023Q1,management_expenses,49221526350.231804,49221526350.23181,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2023Q1,net_earned_premium,113867609916.9667,113867609916.96667,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2023Q1,management_expenses,49221526350.231804,49221526350.231804,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2023Q1,net_earned_premium,113867609916.9667,113867609916.96669,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q1,net_incurred_claims,56035896935.83886,56035896935.83886,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q1,net_premium,140306484527.99188,140306484527.99188,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q1,underwriting_result,6270472745.301506,6270472745.301505,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q2,ceded_premium,285155774646.57166,285155774646.5717,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2023Q2,commission,66220641616.162544,66220641616.16255,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2023Q2,gross_premium,510136853415.4351,510136853415.4352,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2023Q2,commission,66220641616.162544,66220641616.162544,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2023Q2,gross_premium,510136853415.4351,510136853415.4351,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q2,management_expenses,87633809511.72673,87633809511.72673,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q2,net_earned_premium,220954532710.49088,220954532710.49088,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q2,net_incurred_claims,107343662137.1817,107343662137.18169,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q2,net_premium,224981078768.86343,224981078768.86343,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q2,underwriting_result,16991272533.68805,16991272533.68805,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2023Q3,ceded_premium,402024220257.7934,402024220257.7935,-3.3306690738754696e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2023Q3,commission,98992963896.1311,98992963896.1311,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2023Q3,ceded_premium,402024220257.7934,402024220257.79346,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2023Q3,commission,98992963896.13109,98992963896.1311,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q3,gross_premium,743164123588.3739,743164123588.3739,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q3,management_expenses,137588052257.66052,137588052257.66052,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q3,net_earned_premium,328934190464.2241,328934190464.22406,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -930,8 +930,8 @@ non_life,2023Q4,management_expenses,181821192914.6162,181821192914.6162,0.0,IRA'
 non_life,2023Q4,net_earned_premium,439777277243.1801,439777277243.1801,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q4,net_incurred_claims,209630177945.6142,209630177945.6142,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2023Q4,net_premium,439612369233.2976,439612369233.2976,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2023Q4,underwriting_result,31135156246.510838,31135156246.51084,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2024Q1,ceded_premium,165212972273.33,165212972273.33002,-2.220446049250313e-14,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
+non_life,2023Q4,underwriting_result,31135156246.510838,31135156246.510838,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2024Q1,ceded_premium,165212972273.33002,165212972273.33002,0.0,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
 non_life,2024Q1,commission,40512763927.59903,40512763927.59903,0.0,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
 non_life,2024Q1,gross_claims,112803143294.379,112803143294.379,0.0,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
 non_life,2024Q1,gross_premium,313055391710.54,313055391710.54,0.0,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
@@ -949,47 +949,47 @@ non_life,2024Q2,net_earned_premium,226832897787.94147,226832897787.9414,2.220446
 non_life,2024Q2,net_incurred_claims,132203626405.72522,132203626405.72523,-1.1102230246251565e-14,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
 non_life,2024Q2,net_premium,249965062178.66675,249965062178.66672,2.220446049250313e-14,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
 non_life,2024Q2,underwriting_result,-37833002286.53786,-37833002286.537865,-2.220446049250313e-14,IRA printed insurer totals only (no business-line split) for Q2 2024.,ok
-non_life,2024Q3,ceded_premium,413864283332.2132,413864283332.2132,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2024Q3,ceded_premium,413864283332.2132,413864283332.21313,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2024Q3,commission,111062054431.70587,111062054431.70589,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2024Q3,gross_claims,336110878021.31604,336110878021.316,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2024Q3,gross_premium,790926061816.4603,790926061816.4603,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2024Q3,management_expenses,155122415890.85767,155122415890.85764,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2024Q3,net_earned_premium,341398801908.74817,341398801908.7481,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2024Q3,net_earned_premium,341398801908.74817,341398801908.74817,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2024Q3,net_incurred_claims,197845990043.39337,197845990043.39337,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2024Q3,net_premium,377061778484.2471,30808560483.31476,1123.8863892665659,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,explained
-non_life,2024Q4,ceded_premium,508179763296.26245,508179763296.2624,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2024Q4,ceded_premium,508179763296.2625,508179763296.26245,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2024Q4,commission,141822208732.93,141822208732.93,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2024Q4,gross_claims,442067277526.9391,442067277526.9391,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2024Q4,gross_premium,976511013609.0139,976511013609.014,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2024Q4,management_expenses,224135503444.80725,224135503444.8072,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2024Q4,gross_premium,976511013609.0138,976511013609.014,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2024Q4,management_expenses,224135503444.80725,224135503444.80722,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2024Q4,net_earned_premium,452545161058.4634,452545161058.4633,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2024Q4,net_incurred_claims,263782870072.13147,263782870072.13144,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2024Q4,net_incurred_claims,263782870072.1315,263782870072.13144,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2024Q4,net_premium,468331250312.7514,468331250312.7516,-4.440892098500626e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2025Q1,ceded_premium,163390994463.83755,163390994463.83755,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2025Q1,ceded_premium,163390994463.8376,163390994463.83755,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q1,commission,46016566426.94792,46016566426.94793,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q1,gross_claims,93192348892.0647,93192348892.06471,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q1,gross_premium,329172541695.53394,329172541695.53394,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q1,management_expenses,52673938779.32348,52673938779.32348,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q1,net_earned_premium,122322449897.74231,122322449897.7423,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2025Q1,net_incurred_claims,59195428825.99166,59195428825.99165,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2025Q1,net_incurred_claims,59195428825.99167,59195428825.99165,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q1,net_premium,165781547231.6964,165781547231.69638,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q2,ceded_premium,286553455807.1275,286553455807.1275,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q2,commission,78781322578.6178,78781322578.61781,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2025Q2,gross_claims,199159934232.092,199159934232.092,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2025Q2,gross_claims,199159934232.09198,199159934232.092,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q2,gross_premium,572603215242.5518,572603215242.5518,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q2,management_expenses,109311941283.39764,109311941283.39764,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2025Q2,net_earned_premium,246717331799.59256,246717331799.59253,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2025Q2,net_earned_premium,246717331799.59256,246717331799.59256,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q2,net_incurred_claims,118176985185.16614,118176985185.16615,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q2,net_premium,286049759435.4243,286049759435.4243,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2025Q3,ceded_premium,427832330333.25604,427832330333.256,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2025Q3,commission,117359102496.58061,117359102496.5806,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2025Q3,ceded_premium,427832330333.25604,427832330333.25604,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2025Q3,commission,117359102496.58061,117359102496.58061,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q3,gross_claims,341973168319.4692,341973168319.4692,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q3,gross_premium,875643334888.0402,875643334888.04,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q3,management_expenses,170990284246.55222,170990284246.5522,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q3,net_earned_premium,386000796776.6011,386000796776.6011,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2025Q3,net_incurred_claims,197460989278.25186,197460989278.25183,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2025Q3,net_incurred_claims,197460989278.25186,197460989278.25186,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q3,net_premium,447811004554.78406,447811004554.784,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2025Q4,ceded_premium,506511647073.786,506511647073.786,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2025Q4,ceded_premium,506511647073.786,506511647073.78595,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q4,commission,146587413413.1228,146587413413.1228,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q4,gross_claims,351152428611.78033,351152428611.7802,4.440892098500626e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q4,gross_premium,1001535045986.8115,1001535045986.8118,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -997,12 +997,12 @@ non_life,2025Q4,management_expenses,227978819354.82693,227978819354.82693,0.0,IR
 non_life,2025Q4,net_earned_premium,480265512240.9264,480265512240.92633,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q4,net_incurred_claims,228973371763.29822,228973371763.29825,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2025Q4,net_premium,495023398913.0255,495023398913.0258,-6.661338147750939e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2026Q1,ceded_premium,161557760933.00497,161557760933.00497,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2026Q1,ceded_premium,161557760933.00494,161557760933.00497,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q1,commission,45805629090.94159,45805629090.94159,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q1,gross_claims,117666235441.81262,117666235441.8126,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q1,gross_premium,319654326037.02185,319654326037.02185,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q1,management_expenses,52433953025.59699,52433953025.597,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2026Q1,net_earned_premium,126800129360.48154,126800129360.48157,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2026Q1,net_earned_premium,126800129360.48154,126800129360.48155,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q1,net_incurred_claims,56954352347.9104,56954352347.9104,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q1,net_premium,158096565104.0169,158096565104.0169,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q2,ceded_premium,288117631029.38904,288117631029.3891,-2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
@@ -1010,16 +1010,16 @@ non_life,2026Q2,commission,83737612040.30206,83737612040.30206,0.0,IRA's printed
 non_life,2026Q2,gross_claims,206190491233.12964,206190491233.12964,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q2,gross_premium,552932908707.8817,552932908707.8817,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q2,management_expenses,104843044300.68909,104843044300.68909,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2026Q2,net_earned_premium,259828654205.8161,259828654205.8161,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2026Q2,net_earned_premium,259828654205.8161,259828654205.81613,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q2,net_incurred_claims,121248703437.10739,121248703437.1074,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q2,net_premium,264815277678.4926,264815277678.4926,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q3,ceded_premium,414457096486.3941,414457096486.3941,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2026Q3,commission,124977007724.89546,124919761724.89546,0.045826216132294206,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2026Q3,commission,124977007724.89548,124919761724.89546,0.04582621613231641,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q3,gross_claims,315368646623.1993,315368646623.1992,2.220446049250313e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q3,gross_premium,822086880880.4387,822086880880.4388,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q3,management_expenses,157807791305.38983,157807791305.38983,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q3,net_earned_premium,355210044976.4859,355210044976.4859,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
-non_life,2026Q3,net_incurred_claims,197842094751.96234,197842094751.9624,-3.3306690738754696e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
+non_life,2026Q3,net_incurred_claims,197842094751.96234,197842094751.96237,-1.1102230246251565e-14,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 non_life,2026Q3,net_premium,407629784394.0447,407629784394.0447,0.0,IRA's printed Total row is not the sum of the insurer rows in the same table; the sum of rows is used,ok
 hmo,2024Q1,underwriting_result,,0.0,,IRA printed insurer totals only (no business-line split) for Q1 2024.,ok
 micro,2017Q4,ceded_premium,,0.0,,,ok

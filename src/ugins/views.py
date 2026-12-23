@@ -168,20 +168,20 @@ def workbook(g, w, comp, chk):
             "Combined ratio = loss ratio + commission / NEP + management expenses / NEP.",
             *[f"Gap {k}: {v}" for k, v in GAPS.items()], *[f"{k}: {v}" for k, v in TOTALS_ONLY.items()],
             f"Built {dt.date.today().isoformat()}."]})
-        readme.to_excel(x, "README", index=False)
+        readme.to_excel(x, sheet_name="README", index=False)
         m = g[g.line == "total"].pivot_table(index=["segment", "stream_id", "period"], columns="measure",
                                                values="value_ugx", aggfunc="sum").reset_index()
         m.insert(2, "name", m.stream_id.map(names))
-        m.to_excel(x, "insurer_totals", index=False)
+        m.to_excel(x, sheet_name="insurer_totals", index=False)
         w2 = w.copy()
         w2.insert(2, "name", w2.stream_id.map(names))
-        w2.to_excel(x, "ratios", index=False)
+        w2.to_excel(x, sheet_name="ratios", index=False)
         mk = g[g.line == "total"].groupby(["segment", "period", "measure"]).value_ugx.sum().unstack().reset_index()
-        mk.to_excel(x, "market_totals", index=False)
+        mk.to_excel(x, sheet_name="market_totals", index=False)
         ln = g[g.line != "total"].groupby(["segment", "period", "line", "measure"]).value_ugx.sum().unstack().reset_index()
-        ln.to_excel(x, "market_by_line", index=False)
-        comp.to_excel(x, "companies", index=False)
-        chk.to_excel(x, "totals_check", index=False)
+        ln.to_excel(x, sheet_name="market_by_line", index=False)
+        comp.to_excel(x, sheet_name="companies", index=False)
+        chk.to_excel(x, sheet_name="totals_check", index=False)
     return path
 
 
