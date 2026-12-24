@@ -44,7 +44,7 @@ section[hidden]{display:none}.wide{grid-column:1/-1}
 details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin-top:8px}
 .flag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:10px;background:var(--surface-2);border:1px solid var(--border);color:var(--text-secondary)}
 ul.notes{margin:6px 0 0;padding-left:18px;color:var(--text-secondary);font-size:12px}
-.bar.pf label:not(:has(#ctry)),.bar.pf:not(:has(#ctry)),.bar.pf + #pflag{display:none}#tab-country a{color:var(--series-1)}
+.bar.pf label:not(:has(#ctry)),.bar.pf:not(:has(#ctry)),.bar.pf + #pflag{display:none}#tab-country a,#tab-register a{color:var(--series-1)}#tab-register .txt td,#tab-register .txt th{text-align:left}#tab-register .dots td:not(:first-child),#tab-register .dots th:not(:first-child){text-align:center}#tab-register .rgscroll{max-height:560px;overflow:auto}#tab-register .rgscroll thead th{position:sticky;top:0;background:var(--surface-1)}#tab-register .wrap td{white-space:normal;vertical-align:top}#tab-register .wrap td:first-child{white-space:nowrap}#tab-register .mut{color:var(--text-muted)}
 </style>
 </head>
 <body>
@@ -55,12 +55,13 @@ ul.notes{margin:6px 0 0;padding-left:18px;color:var(--text-secondary);font-size:
 <nav class="tabs" role="tablist" id="tabs">
   <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
   <button role="tab" data-tab="country" aria-selected="false">Country profile</button>
+  <button role="tab" data-tab="register" aria-selected="false">Registered companies</button>
   <button role="tab" data-tab="claims" aria-selected="false">Claims by business line</button>
   <button role="tab" data-tab="share" aria-selected="false">Market share</button>
   <button role="tab" data-tab="mix" aria-selected="false">Business mix</button>
   <button role="tab" data-tab="profile" aria-selected="false">Insurer profile</button>
   <button role="tab" data-tab="uw" aria-selected="false">Underwriting result</button>
-  <button role="tab" data-tab="registry" aria-selected="false">Registered insurers</button>
+  <button role="tab" data-tab="registry" aria-selected="false">Reporting entities</button>
   <button role="tab" data-tab="notes" aria-selected="false">Data notes</button>
 </nav>
 
@@ -80,6 +81,8 @@ ul.notes{margin:6px 0 0;padding-left:18px;color:var(--text-secondary);font-size:
 <p class="note" id="pflag" style="margin:-10px 0 14px"></p>
 
 <section id="tab-country" hidden></section>
+
+<section id="tab-register" hidden></section>
 
 <section id="tab-overview">
 <div class="tiles" id="tiles"></div>
@@ -174,6 +177,7 @@ ul.notes{margin:6px 0 0;padding-left:18px;color:var(--text-secondary);font-size:
 <div class="tip" id="tip"></div>
 </div>
 <script src="profile.js"></script>
+<script src="register.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

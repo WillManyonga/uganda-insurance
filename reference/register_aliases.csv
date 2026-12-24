@@ -1,0 +1,52 @@
+iso3,segment,pattern,entity
+UGA,,^(chartis|aig)\b,AIG Uganda
+UGA,non_life,insurance company of east africa|^icea (general|lion general),ICEA Lion General Insurance Uganda
+UGA,life,^icea,ICEA Lion Life Assurance Uganda
+UGA,non_life,^(niko|sanlam uganda general|sanlam general),Sanlam General Insurance (formerly NIKO)
+UGA,non_life,^sanlam ?allianz general,SanlamAllianz General Insurance Uganda
+UGA,life,^sanlam,SanlamAllianz Life Insurance Uganda
+UGA,life,^(uap|old mutual),Old Mutual Life Assurance Uganda
+UGA,non_life,^(uap|old mutual),Old Mutual General Insurance Uganda
+UGA,non_life,jubilee (insurance co|allianz),Jubilee Allianz General Insurance (formerly Jubilee Insurance)
+UGA,non_life,^(national insurance corporation|nic general),NIC General Insurance (National Insurance Corporation)
+UGA,life,^nic corporation,NIC Life Assurance Uganda
+UGA,life,^goldstar life|prudential,Prudential Assurance Uganda
+UGA,non_life,^aar (insurance )?general,AAR Insurance Uganda
+UGA,micro,^grand micro,GMI (micro-insurer)
+UGA,hmo,^aar health,AAR Insurance Uganda
+UGA,hmo,^case ?med,Case Med Care
+UGA,hmo,catherine,St Catherine's Hospital / Medicare
+UGA,brokers,^chancery,Chancery Wright
+UGA,brokers,aris risk|african risk,African Risk and Insurance Services (ARIS)
+UGA,brokers,^padre pio,Padre Pio
+UGA,reinsurance_brokers,^(bic international reins|minerva re),Minerva Reinsurance Brokers (formerly BIC International)
+UGA,brokers,^(aon|minet),Minet (formerly Aon)
+UGA,brokers,^(gras savoye|willis),Willis Towers Watson (formerly Gras Savoye)
+UGA,brokers,^(bartlett africa|savoy ),Savoy Insurance Brokerage (formerly Bartlett Africa)
+UGA,brokers,sun ?bridge|sun bridge,Sunbridge International
+UGA,bancassurance,^(nc bank|ncba),NCBA Bank
+UGA,bancassurance,^(barclays|absa),Absa Bank
+UGA,bancassurance,^centenary,Centenary Bank
+UGA,bancassurance,^finance trust,Finance Trust Bank
+UGA,bancassurance,^pride micro,Pride Microfinance
+UGA,reinsurers,^uganda re-?\s?ins,Uganda Re
+UGA,reinsurers,^kenya re,Kenya Re Uganda
+UGA,adjusters,^bengal,Bengal
+UGA,adjusters,^zolm,Zolm
+UGA,adjusters,^proba,Proba
+UGA,adjusters,^uprise,Uprise
+UGA,adjusters,^ilarm,ILARM
+UGA,adjusters,^barfric,Barfric
+UGA,adjusters,^ask corp,ASK Corporate Consultants
+UGA,adjusters,^elit,Elite Assessors (Elit Liability Management)
+UGA,adjusters,mclaren,McLarens
+UGA,adjusters,^assid,Assiduous Claim Handlers
+UGA,adjusters,speciali[sz]ed safety|^ssel,Specialised Safety Engineers
+UGA,adjusters,^general adj,General Adjusters
+UGA,adjusters,cathan,SM-Cathan
+UGA,adjusters,^independent adj,Independent Adjusters
+UGA,adjusters,^international adj,International Adjusters
+UGA,brokers,^kiboko,Kiboko
+UGA,brokers,^mic global,MIC Global Risks
+UGA,brokers,^clarkson,Clarkson Insurance Brokers
+UGA,brokers,^leom,Leom
