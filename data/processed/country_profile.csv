@@ -1,0 +1,522 @@
+country,year,segment,row_type,name,basis,currency,local_m,usd_m,lcu_per_usd,market_share
+Uganda,2017,Non-life,class,Motor,gross_premium,UGX,122044.5066,33.7959,3611.2244580446,
+Uganda,2017,Non-life,class,Health & medical,gross_premium,UGX,85766.663,23.75,3611.2244580446,
+Uganda,2017,Non-life,class,Fire,gross_premium,UGX,82974.2382,22.9768,3611.2244580446,
+Uganda,2017,Non-life,class,Personal accident,gross_premium,UGX,43871.4165,12.1486,3611.2244580446,
+Uganda,2017,Non-life,class,Marine & aviation,gross_premium,UGX,31679.5685,8.7725,3611.2244580446,
+Uganda,2017,Non-life,class,Miscellaneous,gross_premium,UGX,31579.9301,8.7449,3611.2244580446,
+Uganda,2017,Non-life,class,Engineering,gross_premium,UGX,26610.0879,7.3687,3611.2244580446,
+Uganda,2017,Non-life,class,Workers' compensation,gross_premium,UGX,14248.7573,3.9457,3611.2244580446,
+Uganda,2017,Non-life,class,Theft / burglary,gross_premium,UGX,12032.2076,3.3319,3611.2244580446,
+Uganda,2017,Non-life,class,Liability,gross_premium,UGX,11709.3757,3.2425,3611.2244580446,
+Uganda,2017,Non-life,class,Bonds,gross_premium,UGX,9028.0935,2.5,3611.2244580446,
+Uganda,2017,Non-life,total,Total,gross_premium,UGX,471544.8448,130.5776,3611.2244580446,
+Uganda,2017,Non-life,insurer,SanlamAllianz General Insurance Uganda,gross_premium,UGX,162310.934,44.9462,3611.2244580446,0.344211
+Uganda,2017,Non-life,insurer,Old Mutual General Insurance Uganda,gross_premium,UGX,103403.04,28.6338,3611.2244580446,0.219286
+Uganda,2017,Non-life,insurer,Britam Insurance Uganda,gross_premium,UGX,44024.745,12.1911,3611.2244580446,0.093363
+Uganda,2017,Non-life,insurer,Goldstar Insurance,gross_premium,UGX,20808.6837,5.7622,3611.2244580446,0.044129
+Uganda,2017,Non-life,insurer,ICEA Lion General Insurance Uganda,gross_premium,UGX,19831.765,5.4917,3611.2244580446,0.042057
+Uganda,2017,Non-life,insurer,Phoenix of Uganda Assurance,gross_premium,UGX,16504.897,4.5704,3611.2244580446,0.035002
+Uganda,2017,Non-life,insurer,NIC General Insurance (National Insurance Corporation),gross_premium,UGX,15781.022,4.37,3611.2244580446,0.033467
+Uganda,2017,Non-life,insurer,APA Insurance Uganda,gross_premium,UGX,15073.19,4.174,3611.2244580446,0.031966
+Uganda,2017,Non-life,insurer,Statewide Insurance (SWICO),gross_premium,UGX,13688.443,3.7905,3611.2244580446,0.029029
+Uganda,2017,Non-life,insurer,Liberty General Insurance Uganda,gross_premium,UGX,12771.102,3.5365,3611.2244580446,0.027084
+Uganda,2017,Non-life,insurer,CIC General Insurance Uganda,gross_premium,UGX,10245.6936,2.8372,3611.2244580446,0.021728
+Uganda,2017,Non-life,insurer,Alliance Africa General Insurance,gross_premium,UGX,10184.408,2.8202,3611.2244580446,0.021598
+Uganda,2017,Non-life,insurer,Excel Insurance,gross_premium,UGX,7517.848,2.0818,3611.2244580446,0.015943
+Uganda,2017,Non-life,insurer,TransAfrica Assurance,gross_premium,UGX,7322.91,2.0278,3611.2244580446,0.01553
+Uganda,2017,Non-life,insurer,Pax Insurance,gross_premium,UGX,5311.603,1.4709,3611.2244580446,0.011264
+Uganda,2017,Non-life,insurer,First Insurance Company (FICO),gross_premium,UGX,3836.562,1.0624,3611.2244580446,0.008136
+Uganda,2017,Non-life,insurer,Nova Insurance,gross_premium,UGX,1770.2037,0.4902,3611.2244580446,0.003754
+Uganda,2017,Non-life,insurer,Rio Insurance,gross_premium,UGX,1157.7948,0.3206,3611.2244580446,0.002455
+Uganda,2017,Life,class,Group life,gross_premium,UGX,70416.4879,19.4993,3611.2244580446,
+Uganda,2017,Life,class,Individual life,gross_premium,UGX,65724.4145,18.2,3611.2244580446,
+Uganda,2017,Life,class,"Deposit admin, unit & non-linked",gross_premium,UGX,19883.2094,5.5059,3611.2244580446,
+Uganda,2017,Life,class,Health / medical,gross_premium,UGX,14074.941,3.8976,3611.2244580446,
+Uganda,2017,Life,total,Total,gross_premium,UGX,170099.0529,47.1029,3611.2244580446,
+Uganda,2017,Life,insurer,Old Mutual Life Assurance Uganda,gross_premium,UGX,45067.116,12.4797,3611.2244580446,0.264946
+Uganda,2017,Life,insurer,Liberty Life Assurance Uganda,gross_premium,UGX,37568.103,10.4031,3611.2244580446,0.22086
+Uganda,2017,Life,insurer,ICEA Lion Life Assurance Uganda,gross_premium,UGX,27594.044,7.6412,3611.2244580446,0.162223
+Uganda,2017,Life,insurer,SanlamAllianz Life Insurance Uganda,gross_premium,UGX,25439.682,7.0446,3611.2244580446,0.149558
+Uganda,2017,Life,insurer,Jubilee Life Insurance Uganda,gross_premium,UGX,21662.9049,5.9988,3611.2244580446,0.127355
+Uganda,2017,Life,insurer,Prudential Assurance Uganda,gross_premium,UGX,6968.482,1.9297,3611.2244580446,0.040967
+Uganda,2017,Life,insurer,CIC Africa Life Assurance Uganda,gross_premium,UGX,3342.289,0.9255,3611.2244580446,0.019649
+Uganda,2017,Life,insurer,NIC Life Assurance Uganda,gross_premium,UGX,1637.842,0.4535,3611.2244580446,0.009629
+Uganda,2017,Life,insurer,Metropolitan Life Insurance Uganda,gross_premium,UGX,818.59,0.2267,3611.2244580446,0.004812
+Uganda,2018,Non-life,class,Motor,gross_premium,UGX,143772.9102,38.5753,3727.06899484612,
+Uganda,2018,Non-life,class,Health & medical,gross_premium,UGX,102501.3727,27.5019,3727.06899484612,
+Uganda,2018,Non-life,class,Fire,gross_premium,UGX,97480.9245,26.1548,3727.06899484612,
+Uganda,2018,Non-life,class,Miscellaneous,gross_premium,UGX,59441.5826,15.9486,3727.06899484612,
+Uganda,2018,Non-life,class,Personal accident,gross_premium,UGX,42374.8516,11.3695,3727.06899484612,
+Uganda,2018,Non-life,class,Engineering,gross_premium,UGX,39499.9127,10.5981,3727.06899484612,
+Uganda,2018,Non-life,class,Marine & aviation,gross_premium,UGX,33598.3882,9.0147,3727.06899484612,
+Uganda,2018,Non-life,class,Liability,gross_premium,UGX,15913.5842,4.2697,3727.06899484612,
+Uganda,2018,Non-life,class,Workers' compensation,gross_premium,UGX,13174.0713,3.5347,3727.06899484612,
+Uganda,2018,Non-life,class,Theft / burglary,gross_premium,UGX,10886.9564,2.9211,3727.06899484612,
+Uganda,2018,Non-life,class,Bonds,gross_premium,UGX,10630.9457,2.8524,3727.06899484612,
+Uganda,2018,Non-life,total,Total,gross_premium,UGX,569275.5001,152.7408,3727.06899484612,
+Uganda,2018,Non-life,insurer,SanlamAllianz General Insurance Uganda,gross_premium,UGX,218034.4509,58.5002,3727.06899484612,0.383003
+Uganda,2018,Non-life,insurer,Old Mutual General Insurance Uganda,gross_premium,UGX,111971.369,30.0427,3727.06899484612,0.196691
+Uganda,2018,Non-life,insurer,Britam Insurance Uganda,gross_premium,UGX,56804.359,15.241,3727.06899484612,0.099784
+Uganda,2018,Non-life,insurer,Goldstar Insurance,gross_premium,UGX,24541.4773,6.5847,3727.06899484612,0.04311
+Uganda,2018,Non-life,insurer,ICEA Lion General Insurance Uganda,gross_premium,UGX,21918.5906,5.8809,3727.06899484612,0.038503
+Uganda,2018,Non-life,insurer,MUA Insurance Uganda,gross_premium,UGX,18544.067,4.9755,3727.06899484612,0.032575
+Uganda,2018,Non-life,insurer,Statewide Insurance (SWICO),gross_premium,UGX,15945.145,4.2782,3727.06899484612,0.02801
+Uganda,2018,Non-life,insurer,NIC General Insurance (National Insurance Corporation),gross_premium,UGX,15931.25,4.2745,3727.06899484612,0.027985
+Uganda,2018,Non-life,insurer,APA Insurance Uganda,gross_premium,UGX,15493.734,4.1571,3727.06899484612,0.027217
+Uganda,2018,Non-life,insurer,Liberty General Insurance Uganda,gross_premium,UGX,13673.144,3.6686,3727.06899484612,0.024019
+Uganda,2018,Non-life,insurer,CIC General Insurance Uganda,gross_premium,UGX,13345.76,3.5808,3727.06899484612,0.023443
+Uganda,2018,Non-life,insurer,Alliance Africa General Insurance,gross_premium,UGX,12529.388,3.3617,3727.06899484612,0.022009
+Uganda,2018,Non-life,insurer,Excel Insurance,gross_premium,UGX,9077.658,2.4356,3727.06899484612,0.015946
+Uganda,2018,Non-life,insurer,TransAfrica Assurance,gross_premium,UGX,7667.058,2.0571,3727.06899484612,0.013468
+Uganda,2018,Non-life,insurer,Pax Insurance,gross_premium,UGX,5823.61,1.5625,3727.06899484612,0.01023
+Uganda,2018,Non-life,insurer,First Insurance Company (FICO),gross_premium,UGX,4100.404,1.1002,3727.06899484612,0.007203
+Uganda,2018,Non-life,insurer,Nova Insurance,gross_premium,UGX,2654.451,0.7122,3727.06899484612,0.004663
+Uganda,2018,Non-life,insurer,Rio Insurance,gross_premium,UGX,1182.1838,0.3172,3727.06899484612,0.002077
+Uganda,2018,Non-life,insurer,Mayfair Insurance Uganda,gross_premium,UGX,37.4005,0.01,3727.06899484612,6.6e-05
+Uganda,2018,Non-life,insurer,AIG Uganda,gross_premium,UGX,0.0,0.0,3727.06899484612,0.0
+Uganda,2018,Life,class,Group life,gross_premium,UGX,96940.3873,26.0098,3727.06899484612,
+Uganda,2018,Life,class,Individual life,gross_premium,UGX,75848.671,20.3508,3727.06899484612,
+Uganda,2018,Life,class,Health / medical,gross_premium,UGX,32092.1729,8.6106,3727.06899484612,
+Uganda,2018,Life,class,"Deposit admin, unit & non-linked",gross_premium,UGX,15732.757,4.2212,3727.06899484612,
+Uganda,2018,Life,total,Total,gross_premium,UGX,220613.9882,59.1924,3727.06899484612,
+Uganda,2018,Life,insurer,Old Mutual Life Assurance Uganda,gross_premium,UGX,51929.225,13.933,3727.06899484612,0.235385
+Uganda,2018,Life,insurer,Liberty Life Assurance Uganda,gross_premium,UGX,35485.94,9.5211,3727.06899484612,0.160851
+Uganda,2018,Life,insurer,SanlamAllianz Life Insurance Uganda,gross_premium,UGX,35185.4742,9.4405,3727.06899484612,0.159489
+Uganda,2018,Life,insurer,ICEA Lion Life Assurance Uganda,gross_premium,UGX,33166.341,8.8988,3727.06899484612,0.150337
+Uganda,2018,Life,insurer,Jubilee Life Insurance Uganda,gross_premium,UGX,27669.819,7.424,3727.06899484612,0.125422
+Uganda,2018,Life,insurer,Prudential Assurance Uganda,gross_premium,UGX,20242.525,5.4312,3727.06899484612,0.091755
+Uganda,2018,Life,insurer,CIC Africa Life Assurance Uganda,gross_premium,UGX,9713.594,2.6062,3727.06899484612,0.04403
+Uganda,2018,Life,insurer,Metropolitan Life Insurance Uganda,gross_premium,UGX,5178.404,1.3894,3727.06899484612,0.023473
+Uganda,2018,Life,insurer,NIC Life Assurance Uganda,gross_premium,UGX,2042.666,0.5481,3727.06899484612,0.009259
+Uganda,2018,Health maintenance organisations,class,Health / medical,gross_premium,UGX,65861.5505,17.6711,3727.06899484612,
+Uganda,2018,Health maintenance organisations,total,Total,gross_premium,UGX,65861.5505,17.6711,3727.06899484612,
+Uganda,2018,Health maintenance organisations,insurer,International Air Ambulance,gross_premium,UGX,31181.739,8.3663,3727.06899484612,0.473444
+Uganda,2018,Health maintenance organisations,insurer,AAR Insurance Uganda,gross_premium,UGX,29036.234,7.7906,3727.06899484612,0.440868
+Uganda,2018,Health maintenance organisations,insurer,Case Med Care,gross_premium,UGX,3550.2735,0.9526,3727.06899484612,0.053905
+Uganda,2018,Health maintenance organisations,insurer,International Medical Link,gross_premium,UGX,1047.9956,0.2812,3727.06899484612,0.015912
+Uganda,2018,Health maintenance organisations,insurer,St Catherine's Hospital / Medicare,gross_premium,UGX,1045.3085,0.2805,3727.06899484612,0.015871
+Uganda,2018,Micro-insurance,class,Funeral,gross_premium,UGX,19.7787,0.0053,3727.06899484612,
+Uganda,2018,Micro-insurance,class,Group life,gross_premium,UGX,4.1054,0.0011,3727.06899484612,
+Uganda,2018,Micro-insurance,class,Health / medical,gross_premium,UGX,0.4316,0.0001,3727.06899484612,
+Uganda,2018,Micro-insurance,total,Total,gross_premium,UGX,24.3157,0.0065,3727.06899484612,
+Uganda,2018,Micro-insurance,insurer,GMI (micro-insurer),gross_premium,UGX,24.3157,0.0065,3727.06899484612,1.0
+Uganda,2019,Non-life,class,Motor,gross_premium,UGX,141106.2779,38.0951,3704.04907169681,
+Uganda,2019,Non-life,class,Fire,gross_premium,UGX,116115.6517,31.3483,3704.04907169681,
+Uganda,2019,Non-life,class,Health & medical,gross_premium,UGX,108053.328,29.1717,3704.04907169681,
+Uganda,2019,Non-life,class,Miscellaneous,gross_premium,UGX,79089.4774,21.3522,3704.04907169681,
+Uganda,2019,Non-life,class,Personal accident,gross_premium,UGX,51921.7002,14.0176,3704.04907169681,
+Uganda,2019,Non-life,class,Marine & aviation,gross_premium,UGX,40056.3725,10.8142,3704.04907169681,
+Uganda,2019,Non-life,class,Engineering,gross_premium,UGX,31963.4104,8.6293,3704.04907169681,
+Uganda,2019,Non-life,class,Liability,gross_premium,UGX,13984.1959,3.7754,3704.04907169681,
+Uganda,2019,Non-life,class,Bonds,gross_premium,UGX,13945.5807,3.765,3704.04907169681,
+Uganda,2019,Non-life,class,Workers' compensation,gross_premium,UGX,11142.4578,3.0082,3704.04907169681,
+Uganda,2019,Non-life,class,Theft / burglary,gross_premium,UGX,9405.2893,2.5392,3704.04907169681,
+Uganda,2019,Non-life,total,Total,gross_premium,UGX,616783.7418,166.5161,3704.04907169681,
+Uganda,2019,Non-life,insurer,SanlamAllianz General Insurance Uganda,gross_premium,UGX,236234.859,63.7775,3704.04907169681,0.383011
+Uganda,2019,Non-life,insurer,Old Mutual General Insurance Uganda,gross_premium,UGX,111102.767,29.995,3704.04907169681,0.180132
+Uganda,2019,Non-life,insurer,Britam Insurance Uganda,gross_premium,UGX,63036.193,17.0182,3704.04907169681,0.102201
+Uganda,2019,Non-life,insurer,Goldstar Insurance,gross_premium,UGX,25847.4923,6.9782,3704.04907169681,0.041907
+Uganda,2019,Non-life,insurer,ICEA Lion General Insurance Uganda,gross_premium,UGX,24044.442,6.4914,3704.04907169681,0.038984
+Uganda,2019,Non-life,insurer,CIC General Insurance Uganda,gross_premium,UGX,20044.543,5.4115,3704.04907169681,0.032498
+Uganda,2019,Non-life,insurer,MUA Insurance Uganda,gross_premium,UGX,20025.984,5.4065,3704.04907169681,0.032468
+Uganda,2019,Non-life,insurer,NIC General Insurance (National Insurance Corporation),gross_premium,UGX,18199.9607,4.9135,3704.04907169681,0.029508
+Uganda,2019,Non-life,insurer,Liberty General Insurance Uganda,gross_premium,UGX,17506.005,4.7262,3704.04907169681,0.028383
+Uganda,2019,Non-life,insurer,APA Insurance Uganda,gross_premium,UGX,15294.566,4.1291,3704.04907169681,0.024797
+Uganda,2019,Non-life,insurer,Alliance Africa General Insurance,gross_premium,UGX,15263.61,4.1208,3704.04907169681,0.024747
+Uganda,2019,Non-life,insurer,Statewide Insurance (SWICO),gross_premium,UGX,14944.618,4.0347,3704.04907169681,0.02423
+Uganda,2019,Non-life,insurer,Excel Insurance,gross_premium,UGX,9159.0923,2.4727,3704.04907169681,0.01485
+Uganda,2019,Non-life,insurer,TransAfrica Assurance,gross_premium,UGX,6294.581,1.6994,3704.04907169681,0.010205
+Uganda,2019,Non-life,insurer,Pax Insurance,gross_premium,UGX,5352.79,1.4451,3704.04907169681,0.008679
+Uganda,2019,Non-life,insurer,First Insurance Company (FICO),gross_premium,UGX,5269.359,1.4226,3704.04907169681,0.008543
+Uganda,2019,Non-life,insurer,Mayfair Insurance Uganda,gross_premium,UGX,5137.462,1.387,3704.04907169681,0.008329
+Uganda,2019,Non-life,insurer,GA Insurance Uganda,gross_premium,UGX,2307.815,0.6231,3704.04907169681,0.003742
+Uganda,2019,Non-life,insurer,Rio Insurance,gross_premium,UGX,1239.8384,0.3347,3704.04907169681,0.00201
+Uganda,2019,Non-life,insurer,AIG Uganda,gross_premium,UGX,477.764,0.129,3704.04907169681,0.000775
+Uganda,2019,Life,class,Individual life,gross_premium,UGX,190750.7664,51.4979,3704.04907169681,
+Uganda,2019,Life,class,Group life,gross_premium,UGX,40101.3356,10.8264,3704.04907169681,
+Uganda,2019,Life,class,Health / medical,gross_premium,UGX,24928.03,6.7299,3704.04907169681,
+Uganda,2019,Life,class,"Deposit admin, unit & non-linked",gross_premium,UGX,13453.332,3.6321,3704.04907169681,
+Uganda,2019,Life,total,Total,gross_premium,UGX,269233.4639,72.6863,3704.04907169681,
+Uganda,2019,Life,insurer,Old Mutual Life Assurance Uganda,gross_premium,UGX,47531.647,12.8323,3704.04907169681,0.176544
+Uganda,2019,Life,insurer,Jubilee Life Insurance Uganda,gross_premium,UGX,45098.513,12.1755,3704.04907169681,0.167507
+Uganda,2019,Life,insurer,Liberty Life Assurance Uganda,gross_premium,UGX,41589.317,11.2281,3704.04907169681,0.154473
+Uganda,2019,Life,insurer,SanlamAllianz Life Insurance Uganda,gross_premium,UGX,39823.2259,10.7513,3704.04907169681,0.147913
+Uganda,2019,Life,insurer,ICEA Lion Life Assurance Uganda,gross_premium,UGX,39657.401,10.7065,3704.04907169681,0.147297
+Uganda,2019,Life,insurer,Prudential Assurance Uganda,gross_premium,UGX,36125.308,9.7529,3704.04907169681,0.134178
+Uganda,2019,Life,insurer,Metropolitan Life Insurance Uganda,gross_premium,UGX,10076.715,2.7205,3704.04907169681,0.037427
+Uganda,2019,Life,insurer,CIC Africa Life Assurance Uganda,gross_premium,UGX,7499.919,2.0248,3704.04907169681,0.027857
+Uganda,2019,Life,insurer,NIC Life Assurance Uganda,gross_premium,UGX,1831.418,0.4944,3704.04907169681,0.006802
+Uganda,2019,Health maintenance organisations,class,Health / medical,gross_premium,UGX,76271.5348,20.5914,3704.04907169681,
+Uganda,2019,Health maintenance organisations,total,Total,gross_premium,UGX,76271.5348,20.5914,3704.04907169681,
+Uganda,2019,Health maintenance organisations,insurer,International Air Ambulance,gross_premium,UGX,33346.57,9.0027,3704.04907169681,0.437209
+Uganda,2019,Health maintenance organisations,insurer,AAR Insurance Uganda,gross_premium,UGX,29740.0,8.0291,3704.04907169681,0.389923
+Uganda,2019,Health maintenance organisations,insurer,International Medical Link,gross_premium,UGX,8951.8986,2.4168,3704.04907169681,0.117369
+Uganda,2019,Health maintenance organisations,insurer,Case Med Care,gross_premium,UGX,3909.8353,1.0556,3704.04907169681,0.051262
+Uganda,2019,Health maintenance organisations,insurer,St Catherine's Hospital / Medicare,gross_premium,UGX,323.2309,0.0873,3704.04907169681,0.004238
+Uganda,2019,Micro-insurance,class,Individual life,gross_premium,UGX,138.9048,0.0375,3704.04907169681,
+Uganda,2019,Micro-insurance,class,Health / medical,gross_premium,UGX,0.8687,0.0002,3704.04907169681,
+Uganda,2019,Micro-insurance,class,Group life,gross_premium,UGX,0.0,0.0,3704.04907169681,
+Uganda,2019,Micro-insurance,class,Funeral,gross_premium,UGX,0.0,0.0,3704.04907169681,
+Uganda,2019,Micro-insurance,class,Not split by class,gross_premium,UGX,536.837,0.1449,3704.04907169681,
+Uganda,2019,Micro-insurance,total,Total,gross_premium,UGX,676.6105,0.1827,3704.04907169681,
+Uganda,2019,Micro-insurance,insurer,GMI (micro-insurer),gross_premium,UGX,676.6105,0.1827,3704.04907169681,1.0
+Uganda,2019,Micro-insurance,insurer,Edge Micro Insurance,gross_premium,UGX,0.0,0.0,3704.04907169681,0.0
+Uganda,2020,Non-life,class,Motor,gross_premium,UGX,152907.2681,41.1235,3718.24892270923,
+Uganda,2020,Non-life,class,Health & medical,gross_premium,UGX,132732.038,35.6975,3718.24892270923,
+Uganda,2020,Non-life,class,Fire,gross_premium,UGX,121134.1563,32.5783,3718.24892270923,
+Uganda,2020,Non-life,class,Personal accident,gross_premium,UGX,57799.5407,15.5448,3718.24892270923,
+Uganda,2020,Non-life,class,Miscellaneous,gross_premium,UGX,53818.7525,14.4742,3718.24892270923,
+Uganda,2020,Non-life,class,Marine & aviation,gross_premium,UGX,45646.4183,12.2763,3718.24892270923,
+Uganda,2020,Non-life,class,Engineering,gross_premium,UGX,39894.6051,10.7294,3718.24892270923,
+Uganda,2020,Non-life,class,Liability,gross_premium,UGX,17914.289,4.8179,3718.24892270923,
+Uganda,2020,Non-life,class,Bonds,gross_premium,UGX,15582.0005,4.1907,3718.24892270923,
+Uganda,2020,Non-life,class,Workers' compensation,gross_premium,UGX,12613.4634,3.3923,3718.24892270923,
+Uganda,2020,Non-life,class,Theft / burglary,gross_premium,UGX,11988.0787,3.2241,3718.24892270923,
+Uganda,2020,Non-life,total,Total,gross_premium,UGX,662030.6106,178.049,3718.24892270923,
+Uganda,2020,Non-life,insurer,SanlamAllianz General Insurance Uganda,gross_premium,UGX,237984.4501,64.0044,3718.24892270923,0.359477
+Uganda,2020,Non-life,insurer,Old Mutual General Insurance Uganda,gross_premium,UGX,136514.417,36.7147,3718.24892270923,0.206206
+Uganda,2020,Non-life,insurer,Britam Insurance Uganda,gross_premium,UGX,67045.7293,18.0315,3718.24892270923,0.101273
+Uganda,2020,Non-life,insurer,ICEA Lion General Insurance Uganda,gross_premium,UGX,26403.894,7.1012,3718.24892270923,0.039883
+Uganda,2020,Non-life,insurer,Goldstar Insurance,gross_premium,UGX,24774.3585,6.6629,3718.24892270923,0.037422
+Uganda,2020,Non-life,insurer,MUA Insurance Uganda,gross_premium,UGX,21001.078,5.6481,3718.24892270923,0.031722
+Uganda,2020,Non-life,insurer,NIC General Insurance (National Insurance Corporation),gross_premium,UGX,20677.7007,5.5611,3718.24892270923,0.031234
+Uganda,2020,Non-life,insurer,Liberty General Insurance Uganda,gross_premium,UGX,18413.138,4.9521,3718.24892270923,0.027813
+Uganda,2020,Non-life,insurer,APA Insurance Uganda,gross_premium,UGX,16921.773,4.551,3718.24892270923,0.02556
+Uganda,2020,Non-life,insurer,CIC General Insurance Uganda,gross_premium,UGX,16319.2516,4.389,3718.24892270923,0.02465
+Uganda,2020,Non-life,insurer,Alliance Africa General Insurance,gross_premium,UGX,15239.998,4.0987,3718.24892270923,0.02302
+Uganda,2020,Non-life,insurer,Statewide Insurance (SWICO),gross_premium,UGX,14934.733,4.0166,3718.24892270923,0.022559
+Uganda,2020,Non-life,insurer,Mayfair Insurance Uganda,gross_premium,UGX,10380.3733,2.7917,3718.24892270923,0.01568
+Uganda,2020,Non-life,insurer,TransAfrica Assurance,gross_premium,UGX,9319.4256,2.5064,3718.24892270923,0.014077
+Uganda,2020,Non-life,insurer,Excel Insurance,gross_premium,UGX,9314.24,2.505,3718.24892270923,0.014069
+Uganda,2020,Non-life,insurer,Pax Insurance,gross_premium,UGX,4765.918,1.2818,3718.24892270923,0.007199
+Uganda,2020,Non-life,insurer,First Insurance Company (FICO),gross_premium,UGX,4589.7246,1.2344,3718.24892270923,0.006933
+Uganda,2020,Non-life,insurer,GA Insurance Uganda,gross_premium,UGX,4272.701,1.1491,3718.24892270923,0.006454
+Uganda,2020,Non-life,insurer,AIG Uganda,gross_premium,UGX,1810.3547,0.4869,3718.24892270923,0.002735
+Uganda,2020,Non-life,insurer,Rio Insurance,gross_premium,UGX,1347.3523,0.3624,3718.24892270923,0.002035
+Uganda,2020,Life,class,Individual life,gross_premium,UGX,177527.3743,47.7449,3718.24892270923,
+Uganda,2020,Life,class,Group life,gross_premium,UGX,70421.0216,18.9393,3718.24892270923,
+Uganda,2020,Life,class,"Deposit admin, unit & non-linked",gross_premium,UGX,41071.65,11.046,3718.24892270923,
+Uganda,2020,Life,class,Health / medical,gross_premium,UGX,35207.2949,9.4688,3718.24892270923,
+Uganda,2020,Life,total,Total,gross_premium,UGX,324227.3407,87.1989,3718.24892270923,
+Uganda,2020,Life,insurer,Old Mutual Life Assurance Uganda,gross_premium,UGX,59961.913,16.1264,3718.24892270923,0.184938
+Uganda,2020,Life,insurer,Jubilee Life Insurance Uganda,gross_premium,UGX,59250.469,15.935,3718.24892270923,0.182744
+Uganda,2020,Life,insurer,ICEA Lion Life Assurance Uganda,gross_premium,UGX,58183.801,15.6482,3718.24892270923,0.179454
+Uganda,2020,Life,insurer,Prudential Assurance Uganda,gross_premium,UGX,55026.204,14.799,3718.24892270923,0.169715
+Uganda,2020,Life,insurer,Liberty Life Assurance Uganda,gross_premium,UGX,40150.664,10.7983,3718.24892270923,0.123835
+Uganda,2020,Life,insurer,SanlamAllianz Life Insurance Uganda,gross_premium,UGX,32912.88,8.8517,3718.24892270923,0.101512
+Uganda,2020,Life,insurer,Metropolitan Life Insurance Uganda,gross_premium,UGX,8827.0504,2.374,3718.24892270923,0.027225
+Uganda,2020,Life,insurer,CIC Africa Life Assurance Uganda,gross_premium,UGX,8547.6777,2.2988,3718.24892270923,0.026363
+Uganda,2020,Life,insurer,NIC Life Assurance Uganda,gross_premium,UGX,1366.6815,0.3676,3718.24892270923,0.004215
+Uganda,2020,Health maintenance organisations,class,Health / medical,gross_premium,UGX,73668.9319,19.8128,3718.24892270923,
+Uganda,2020,Health maintenance organisations,total,Total,gross_premium,UGX,73668.9319,19.8128,3718.24892270923,
+Uganda,2020,Health maintenance organisations,insurer,International Air Ambulance,gross_premium,UGX,31739.4158,8.5361,3718.24892270923,0.430839
+Uganda,2020,Health maintenance organisations,insurer,AAR Insurance Uganda,gross_premium,UGX,30542.9909,8.2143,3718.24892270923,0.414598
+Uganda,2020,Health maintenance organisations,insurer,International Medical Link,gross_premium,UGX,7042.3172,1.894,3718.24892270923,0.095594
+Uganda,2020,Health maintenance organisations,insurer,Case Med Care,gross_premium,UGX,4227.0177,1.1368,3718.24892270923,0.057379
+Uganda,2020,Health maintenance organisations,insurer,St Catherine's Hospital / Medicare,gross_premium,UGX,117.1903,0.0315,3718.24892270923,0.001591
+Uganda,2020,Micro-insurance,class,Individual life,gross_premium,UGX,358.4491,0.0964,3718.24892270923,
+Uganda,2020,Micro-insurance,class,Funeral,gross_premium,UGX,181.4108,0.0488,3718.24892270923,
+Uganda,2020,Micro-insurance,class,Health / medical,gross_premium,UGX,0.6626,0.0002,3718.24892270923,
+Uganda,2020,Micro-insurance,total,Total,gross_premium,UGX,540.5225,0.1454,3718.24892270923,
+Uganda,2020,Micro-insurance,insurer,GMI (micro-insurer),gross_premium,UGX,537.5225,0.1446,3718.24892270923,0.99445
+Uganda,2020,Micro-insurance,insurer,Edge Micro Insurance,gross_premium,UGX,3.0,0.0008,3718.24892270923,0.00555
+Uganda,2021,Non-life,class,Motor,gross_premium,UGX,158491.7935,44.1844,3587.05170733908,
+Uganda,2021,Non-life,class,Fire,gross_premium,UGX,129978.7369,36.2355,3587.05170733908,
+Uganda,2021,Non-life,class,Health & medical,gross_premium,UGX,90730.9667,25.294,3587.05170733908,
+Uganda,2021,Non-life,class,Miscellaneous,gross_premium,UGX,65531.0722,18.2688,3587.05170733908,
+Uganda,2021,Non-life,class,Personal accident,gross_premium,UGX,58834.5396,16.4019,3587.05170733908,
+Uganda,2021,Non-life,class,Marine & aviation,gross_premium,UGX,52741.4251,14.7033,3587.05170733908,
+Uganda,2021,Non-life,class,Engineering,gross_premium,UGX,36560.3333,10.1923,3587.05170733908,
+Uganda,2021,Non-life,class,Liability,gross_premium,UGX,24012.0463,6.6941,3587.05170733908,
+Uganda,2021,Non-life,class,Theft / burglary,gross_premium,UGX,19273.8487,5.3732,3587.05170733908,
+Uganda,2021,Non-life,class,Bonds,gross_premium,UGX,16012.4979,4.464,3587.05170733908,
+Uganda,2021,Non-life,class,Workers' compensation,gross_premium,UGX,12550.5545,3.4988,3587.05170733908,
+Uganda,2021,Non-life,total,Total,gross_premium,UGX,664717.8147,185.3104,3587.05170733908,
+Uganda,2021,Non-life,insurer,SanlamAllianz General Insurance Uganda,gross_premium,UGX,172908.766,48.2036,3587.05170733908,0.260124
+Uganda,2021,Non-life,insurer,Old Mutual General Insurance Uganda,gross_premium,UGX,152804.941,42.599,3587.05170733908,0.229879
+Uganda,2021,Non-life,insurer,Britam Insurance Uganda,gross_premium,UGX,70036.07,19.5247,3587.05170733908,0.105362
+Uganda,2021,Non-life,insurer,ICEA Lion General Insurance Uganda,gross_premium,UGX,29487.754,8.2206,3587.05170733908,0.044361
+Uganda,2021,Non-life,insurer,Goldstar Insurance,gross_premium,UGX,28225.284,7.8687,3587.05170733908,0.042462
+Uganda,2021,Non-life,insurer,Liberty General Insurance Uganda,gross_premium,UGX,24444.448,6.8146,3587.05170733908,0.036774
+Uganda,2021,Non-life,insurer,NIC General Insurance (National Insurance Corporation),gross_premium,UGX,23510.257,6.5542,3587.05170733908,0.035369
+Uganda,2021,Non-life,insurer,MUA Insurance Uganda,gross_premium,UGX,23360.189,6.5124,3587.05170733908,0.035143
+Uganda,2021,Non-life,insurer,CIC General Insurance Uganda,gross_premium,UGX,21651.432,6.036,3587.05170733908,0.032572
+Uganda,2021,Non-life,insurer,APA Insurance Uganda,gross_premium,UGX,20803.4397,5.7996,3587.05170733908,0.031297
+Uganda,2021,Non-life,insurer,Alliance Africa General Insurance,gross_premium,UGX,20518.742,5.7202,3587.05170733908,0.030868
+Uganda,2021,Non-life,insurer,Statewide Insurance (SWICO),gross_premium,UGX,17103.676,4.7682,3587.05170733908,0.025731
+Uganda,2021,Non-life,insurer,GA Insurance Uganda,gross_premium,UGX,16624.936,4.6347,3587.05170733908,0.025011
+Uganda,2021,Non-life,insurer,Mayfair Insurance Uganda,gross_premium,UGX,13014.376,3.6282,3587.05170733908,0.019579
+Uganda,2021,Non-life,insurer,Excel Insurance,gross_premium,UGX,9340.557,2.604,3587.05170733908,0.014052
+Uganda,2021,Non-life,insurer,TransAfrica Assurance,gross_premium,UGX,8852.837,2.468,3587.05170733908,0.013318
+Uganda,2021,Non-life,insurer,Pax Insurance,gross_premium,UGX,6028.829,1.6807,3587.05170733908,0.00907
+Uganda,2021,Non-life,insurer,First Insurance Company (FICO),gross_premium,UGX,4039.88,1.1262,3587.05170733908,0.006078
+Uganda,2021,Non-life,insurer,Rio Insurance,gross_premium,UGX,1462.001,0.4076,3587.05170733908,0.002199
+Uganda,2021,Non-life,insurer,AIG Uganda,gross_premium,UGX,499.4,0.1392,3587.05170733908,0.000751
+Uganda,2021,Life,class,Individual life,gross_premium,UGX,238343.491,66.4455,3587.05170733908,
+Uganda,2021,Life,class,Group life,gross_premium,UGX,81858.586,22.8206,3587.05170733908,
+Uganda,2021,Life,class,"Deposit admin, unit & non-linked",gross_premium,UGX,42331.2031,11.8011,3587.05170733908,
+Uganda,2021,Life,class,Health / medical,gross_premium,UGX,33319.384,9.2888,3587.05170733908,
+Uganda,2021,Life,total,Total,gross_premium,UGX,395852.6641,110.356,3587.05170733908,
+Uganda,2021,Life,insurer,Prudential Assurance Uganda,gross_premium,UGX,95394.322,26.5941,3587.05170733908,0.240984
+Uganda,2021,Life,insurer,Jubilee Life Insurance Uganda,gross_premium,UGX,71654.424,19.9759,3587.05170733908,0.181013
+Uganda,2021,Life,insurer,ICEA Lion Life Assurance Uganda,gross_premium,UGX,63623.7471,17.7371,3587.05170733908,0.160726
+Uganda,2021,Life,insurer,Old Mutual Life Assurance Uganda,gross_premium,UGX,63504.209,17.7037,3587.05170733908,0.160424
+Uganda,2021,Life,insurer,Liberty Life Assurance Uganda,gross_premium,UGX,42505.064,11.8496,3587.05170733908,0.107376
+Uganda,2021,Life,insurer,SanlamAllianz Life Insurance Uganda,gross_premium,UGX,34764.07,9.6915,3587.05170733908,0.087821
+Uganda,2021,Life,insurer,CIC Africa Life Assurance Uganda,gross_premium,UGX,12064.507,3.3633,3587.05170733908,0.030477
+Uganda,2021,Life,insurer,Metropolitan Life Insurance Uganda,gross_premium,UGX,9629.225,2.6844,3587.05170733908,0.024325
+Uganda,2021,Life,insurer,NIC Life Assurance Uganda,gross_premium,UGX,2713.096,0.7564,3587.05170733908,0.006854
+Uganda,2021,Health maintenance organisations,class,Health / medical,gross_premium,UGX,41048.7959,11.4436,3587.05170733908,
+Uganda,2021,Health maintenance organisations,total,Total,gross_premium,UGX,41048.7959,11.4436,3587.05170733908,
+Uganda,2021,Health maintenance organisations,insurer,AAR Insurance Uganda,gross_premium,UGX,33335.447,9.2933,3587.05170733908,0.812093
+Uganda,2021,Health maintenance organisations,insurer,Case Med Care,gross_premium,UGX,5950.9499,1.659,3587.05170733908,0.144973
+Uganda,2021,Health maintenance organisations,insurer,International Medical Link,gross_premium,UGX,1638.709,0.4568,3587.05170733908,0.039921
+Uganda,2021,Health maintenance organisations,insurer,St Catherine's Hospital / Medicare,gross_premium,UGX,123.69,0.0345,3587.05170733908,0.003013
+Uganda,2021,Micro-insurance,class,Group life,gross_premium,UGX,489.3061,0.1364,3587.05170733908,
+Uganda,2021,Micro-insurance,class,Individual life,gross_premium,UGX,167.9571,0.0468,3587.05170733908,
+Uganda,2021,Micro-insurance,class,Health / medical,gross_premium,UGX,0.0,0.0,3587.05170733908,
+Uganda,2021,Micro-insurance,class,Funeral,gross_premium,UGX,0.0,0.0,3587.05170733908,
+Uganda,2021,Micro-insurance,total,Total,gross_premium,UGX,657.2632,0.1832,3587.05170733908,
+Uganda,2021,Micro-insurance,insurer,GMI (micro-insurer),gross_premium,UGX,635.2632,0.1771,3587.05170733908,0.966528
+Uganda,2021,Micro-insurance,insurer,Edge Micro Insurance,gross_premium,UGX,22.0,0.0061,3587.05170733908,0.033472
+Uganda,2022,Non-life,class,Motor,gross_premium,UGX,177435.2951,48.0878,3689.81738566862,
+Uganda,2022,Non-life,class,Fire,gross_premium,UGX,128711.1376,34.8828,3689.81738566862,
+Uganda,2022,Non-life,class,Health & medical,gross_premium,UGX,114712.2775,31.0889,3689.81738566862,
+Uganda,2022,Non-life,class,Miscellaneous,gross_premium,UGX,93035.6787,25.2142,3689.81738566862,
+Uganda,2022,Non-life,class,Engineering,gross_premium,UGX,91677.0767,24.846,3689.81738566862,
+Uganda,2022,Non-life,class,Personal accident,gross_premium,UGX,61800.2509,16.7489,3689.81738566862,
+Uganda,2022,Non-life,class,Marine & aviation,gross_premium,UGX,56532.2076,15.3211,3689.81738566862,
+Uganda,2022,Non-life,class,Liability,gross_premium,UGX,34180.1186,9.2634,3689.81738566862,
+Uganda,2022,Non-life,class,Theft / burglary,gross_premium,UGX,26344.3018,7.1397,3689.81738566862,
+Uganda,2022,Non-life,class,Bonds,gross_premium,UGX,16509.6052,4.4744,3689.81738566862,
+Uganda,2022,Non-life,class,Workers' compensation,gross_premium,UGX,14181.8283,3.8435,3689.81738566862,
+Uganda,2022,Non-life,total,Total,gross_premium,UGX,815119.7782,220.9106,3689.81738566862,
+Uganda,2022,Non-life,insurer,Old Mutual General Insurance Uganda,gross_premium,UGX,217743.8309,59.0121,3689.81738566862,0.267131
+Uganda,2022,Non-life,insurer,SanlamAllianz General Insurance Uganda,gross_premium,UGX,193212.6272,52.3637,3689.81738566862,0.237036
+Uganda,2022,Non-life,insurer,Jubilee Health Insurance Uganda,gross_premium,UGX,81427.8734,22.0683,3689.81738566862,0.099897
+Uganda,2022,Non-life,insurer,Britam Insurance Uganda,gross_premium,UGX,73273.1647,19.8582,3689.81738566862,0.089893
+Uganda,2022,Non-life,insurer,ICEA Lion General Insurance Uganda,gross_premium,UGX,34357.5626,9.3115,3689.81738566862,0.04215
+Uganda,2022,Non-life,insurer,Goldstar Insurance,gross_premium,UGX,32285.3524,8.7499,3689.81738566862,0.039608
+Uganda,2022,Non-life,insurer,Liberty General Insurance Uganda,gross_premium,UGX,32024.0851,8.679,3689.81738566862,0.039288
+Uganda,2022,Non-life,insurer,CIC General Insurance Uganda,gross_premium,UGX,30630.8397,8.3015,3689.81738566862,0.037578
+Uganda,2022,Non-life,insurer,Alliance Africa General Insurance,gross_premium,UGX,30443.145,8.2506,3689.81738566862,0.037348
+Uganda,2022,Non-life,insurer,NIC General Insurance (National Insurance Corporation),gross_premium,UGX,28592.9121,7.7491,3689.81738566862,0.035078
+Uganda,2022,Non-life,insurer,MUA Insurance Uganda,gross_premium,UGX,28128.778,7.6234,3689.81738566862,0.034509
+Uganda,2022,Non-life,insurer,APA Insurance Uganda,gross_premium,UGX,24814.387,6.7251,3689.81738566862,0.030443
+Uganda,2022,Non-life,insurer,GA Insurance Uganda,gross_premium,UGX,21458.434,5.8156,3689.81738566862,0.026325
+Uganda,2022,Non-life,insurer,Statewide Insurance (SWICO),gross_premium,UGX,18909.5883,5.1248,3689.81738566862,0.023199
+Uganda,2022,Non-life,insurer,Mayfair Insurance Uganda,gross_premium,UGX,17427.5211,4.7231,3689.81738566862,0.02138
+Uganda,2022,Non-life,insurer,Excel Insurance,gross_premium,UGX,10119.6612,2.7426,3689.81738566862,0.012415
+Uganda,2022,Non-life,insurer,Pax Insurance,gross_premium,UGX,7952.7357,2.1553,3689.81738566862,0.009757
+Uganda,2022,Non-life,insurer,TransAfrica Assurance,gross_premium,UGX,7340.7897,1.9895,3689.81738566862,0.009006
+Uganda,2022,Non-life,insurer,First Insurance Company (FICO),gross_premium,UGX,4840.5036,1.3119,3689.81738566862,0.005938
+Uganda,2022,Non-life,insurer,Rio Insurance,gross_premium,UGX,1563.8598,0.4238,3689.81738566862,0.001919
+Uganda,2022,Non-life,insurer,AIG Uganda,gross_premium,UGX,0.0,0.0,3689.81738566862,0.0
+Uganda,2022,Life,class,Individual life,gross_premium,UGX,241396.7168,65.4224,3689.81738566862,
+Uganda,2022,Life,class,Group life,gross_premium,UGX,111718.8481,30.2776,3689.81738566862,
+Uganda,2022,Life,class,Health / medical,gross_premium,UGX,86900.8439,23.5515,3689.81738566862,
+Uganda,2022,Life,class,"Deposit admin, unit & non-linked",gross_premium,UGX,61275.5417,16.6067,3689.81738566862,
+Uganda,2022,Life,total,Total,gross_premium,UGX,501743.1385,135.9805,3689.81738566862,
+Uganda,2022,Life,insurer,Prudential Assurance Uganda,gross_premium,UGX,115603.449,31.3304,3689.81738566862,0.230404
+Uganda,2022,Life,insurer,ICEA Lion Life Assurance Uganda,gross_premium,UGX,93482.3528,25.3352,3689.81738566862,0.186315
+Uganda,2022,Life,insurer,Old Mutual Life Assurance Uganda,gross_premium,UGX,91882.4748,24.9016,3689.81738566862,0.183127
+Uganda,2022,Life,insurer,Jubilee Life Insurance Uganda,gross_premium,UGX,82129.2317,22.2583,3689.81738566862,0.163688
+Uganda,2022,Life,insurer,SanlamAllianz Life Insurance Uganda,gross_premium,UGX,52571.901,14.2478,3689.81738566862,0.104779
+Uganda,2022,Life,insurer,Liberty Life Assurance Uganda,gross_premium,UGX,50076.7289,13.5716,3689.81738566862,0.099806
+Uganda,2022,Life,insurer,CIC Africa Life Assurance Uganda,gross_premium,UGX,13502.8214,3.6595,3689.81738566862,0.026912
+Uganda,2022,Life,insurer,NIC Life Assurance Uganda,gross_premium,UGX,2494.1788,0.676,3689.81738566862,0.004971
+Uganda,2022,Life,insurer,Metropolitan Life Insurance Uganda,gross_premium,UGX,0.0,0.0,3689.81738566862,0.0
+Uganda,2022,Health maintenance organisations,class,Health / medical,gross_premium,UGX,38287.5151,10.3765,3689.81738566862,
+Uganda,2022,Health maintenance organisations,total,Total,gross_premium,UGX,38287.5151,10.3765,3689.81738566862,
+Uganda,2022,Health maintenance organisations,insurer,AAR Insurance Uganda,gross_premium,UGX,29239.5111,7.9244,3689.81738566862,0.763683
+Uganda,2022,Health maintenance organisations,insurer,Case Med Care,gross_premium,UGX,9048.004,2.4522,3689.81738566862,0.236317
+Uganda,2022,Health maintenance organisations,insurer,International Medical Link,gross_premium,UGX,0.0,0.0,3689.81738566862,0.0
+Uganda,2022,Health maintenance organisations,insurer,St Catherine's Hospital / Medicare,gross_premium,UGX,0.0,0.0,3689.81738566862,0.0
+Uganda,2022,Micro-insurance,class,Group life,gross_premium,UGX,420.952,0.1141,3689.81738566862,
+Uganda,2022,Micro-insurance,class,Individual life,gross_premium,UGX,153.025,0.0415,3689.81738566862,
+Uganda,2022,Micro-insurance,total,Total,gross_premium,UGX,573.977,0.1556,3689.81738566862,
+Uganda,2022,Micro-insurance,insurer,GMI (micro-insurer),gross_premium,UGX,561.346,0.1521,3689.81738566862,0.977994
+Uganda,2022,Micro-insurance,insurer,Edge Micro Insurance,gross_premium,UGX,12.631,0.0034,3689.81738566862,0.022006
+Uganda,2023,Non-life,class,Health & medical,gross_premium,UGX,204781.6314,54.9581,3726.14045997085,
+Uganda,2023,Non-life,class,Motor,gross_premium,UGX,200437.1634,53.7922,3726.14045997085,
+Uganda,2023,Non-life,class,Fire,gross_premium,UGX,151098.8807,40.551,3726.14045997085,
+Uganda,2023,Non-life,class,Miscellaneous,gross_premium,UGX,88763.5541,23.8218,3726.14045997085,
+Uganda,2023,Non-life,class,Personal accident,gross_premium,UGX,68454.4374,18.3714,3726.14045997085,
+Uganda,2023,Non-life,class,Marine & aviation,gross_premium,UGX,64893.8933,17.4158,3726.14045997085,
+Uganda,2023,Non-life,class,Engineering,gross_premium,UGX,59861.1843,16.0652,3726.14045997085,
+Uganda,2023,Non-life,class,Liability,gross_premium,UGX,37444.6323,10.0492,3726.14045997085,
+Uganda,2023,Non-life,class,Theft / burglary,gross_premium,UGX,22838.8386,6.1294,3726.14045997085,
+Uganda,2023,Non-life,class,Bonds,gross_premium,UGX,19465.8063,5.2241,3726.14045997085,
+Uganda,2023,Non-life,class,Workers' compensation,gross_premium,UGX,16448.6335,4.4144,3726.14045997085,
+Uganda,2023,Non-life,total,Total,gross_premium,UGX,934488.6552,250.7927,3726.14045997085,
+Uganda,2023,Non-life,insurer,SanlamAllianz General Insurance Uganda,gross_premium,UGX,196514.6377,52.7395,3726.14045997085,0.210291
+Uganda,2023,Non-life,insurer,Old Mutual General Insurance Uganda,gross_premium,UGX,191349.6691,51.3533,3726.14045997085,0.204764
+Uganda,2023,Non-life,insurer,Jubilee Health Insurance Uganda,gross_premium,UGX,89800.492,24.1001,3726.14045997085,0.096096
+Uganda,2023,Non-life,insurer,Britam Insurance Uganda,gross_premium,UGX,80181.955,21.5188,3726.14045997085,0.085803
+Uganda,2023,Non-life,insurer,Goldstar Insurance,gross_premium,UGX,39630.5337,10.6358,3726.14045997085,0.042409
+Uganda,2023,Non-life,insurer,Liberty General Insurance Uganda,gross_premium,UGX,39442.2,10.5853,3726.14045997085,0.042207
+Uganda,2023,Non-life,insurer,CIC General Insurance Uganda,gross_premium,UGX,36380.57,9.7636,3726.14045997085,0.038931
+Uganda,2023,Non-life,insurer,ICEA Lion General Insurance Uganda,gross_premium,UGX,36039.32,9.672,3726.14045997085,0.038566
+Uganda,2023,Non-life,insurer,Alliance Africa General Insurance,gross_premium,UGX,33100.3687,8.8833,3726.14045997085,0.035421
+Uganda,2023,Non-life,insurer,MUA Insurance Uganda,gross_premium,UGX,32583.3194,8.7445,3726.14045997085,0.034868
+Uganda,2023,Non-life,insurer,NIC General Insurance (National Insurance Corporation),gross_premium,UGX,29766.314,7.9885,3726.14045997085,0.031853
+Uganda,2023,Non-life,insurer,APA Insurance Uganda,gross_premium,UGX,27541.3323,7.3914,3726.14045997085,0.029472
+Uganda,2023,Non-life,insurer,Mayfair Insurance Uganda,gross_premium,UGX,24011.9315,6.4442,3726.14045997085,0.025695
+Uganda,2023,Non-life,insurer,GA Insurance Uganda,gross_premium,UGX,23600.265,6.3337,3726.14045997085,0.025255
+Uganda,2023,Non-life,insurer,Statewide Insurance (SWICO),gross_premium,UGX,19763.667,5.3041,3726.14045997085,0.021149
+Uganda,2023,Non-life,insurer,Excel Insurance,gross_premium,UGX,12794.868,3.4338,3726.14045997085,0.013692
+Uganda,2023,Non-life,insurer,TransAfrica Assurance,gross_premium,UGX,9244.292,2.4809,3726.14045997085,0.009892
+Uganda,2023,Non-life,insurer,Pax Insurance,gross_premium,UGX,8387.534,2.251,3726.14045997085,0.008976
+Uganda,2023,Non-life,insurer,First Insurance Company (FICO),gross_premium,UGX,3686.1327,0.9893,3726.14045997085,0.003945
+Uganda,2023,Non-life,insurer,Rio Insurance,gross_premium,UGX,669.253,0.1796,3726.14045997085,0.000716
+Uganda,2023,Life,class,Individual life,gross_premium,UGX,313978.9672,84.2639,3726.14045997085,
+Uganda,2023,Life,class,Group life,gross_premium,UGX,124342.2992,33.3703,3726.14045997085,
+Uganda,2023,Life,class,Health / medical,gross_premium,UGX,101553.6054,27.2544,3726.14045997085,
+Uganda,2023,Life,class,"Deposit admin, unit & non-linked",gross_premium,UGX,66760.5232,17.9168,3726.14045997085,
+Uganda,2023,Life,total,Total,gross_premium,UGX,606635.395,162.8053,3726.14045997085,
+Uganda,2023,Life,insurer,Prudential Assurance Uganda,gross_premium,UGX,154682.52,41.5128,3726.14045997085,0.254984
+Uganda,2023,Life,insurer,ICEA Lion Life Assurance Uganda,gross_premium,UGX,111517.3561,29.9284,3726.14045997085,0.183829
+Uganda,2023,Life,insurer,Old Mutual Life Assurance Uganda,gross_premium,UGX,106994.7019,28.7146,3726.14045997085,0.176374
+Uganda,2023,Life,insurer,Jubilee Life Insurance Uganda,gross_premium,UGX,98358.865,26.397,3726.14045997085,0.162138
+Uganda,2023,Life,insurer,SanlamAllianz Life Insurance Uganda,gross_premium,UGX,60678.447,16.2845,3726.14045997085,0.100025
+Uganda,2023,Life,insurer,Liberty Life Assurance Uganda,gross_premium,UGX,57276.729,15.3716,3726.14045997085,0.094417
+Uganda,2023,Life,insurer,CIC Africa Life Assurance Uganda,gross_premium,UGX,15603.022,4.1874,3726.14045997085,0.025721
+Uganda,2023,Life,insurer,NIC Life Assurance Uganda,gross_premium,UGX,1523.754,0.4089,3726.14045997085,0.002512
+Uganda,2023,Health maintenance organisations,class,Health / medical,gross_premium,UGX,56361.3775,15.1259,3726.14045997085,
+Uganda,2023,Health maintenance organisations,total,Total,gross_premium,UGX,56361.3775,15.1259,3726.14045997085,
+Uganda,2023,Health maintenance organisations,insurer,AAR Insurance Uganda,gross_premium,UGX,40576.369,10.8897,3726.14045997085,0.719932
+Uganda,2023,Health maintenance organisations,insurer,Case Med Care,gross_premium,UGX,15785.0085,4.2363,3726.14045997085,0.280068
+Uganda,2023,Micro-insurance,class,Individual life,gross_premium,UGX,680.0499,0.1825,3726.14045997085,
+Uganda,2023,Micro-insurance,class,Group life,gross_premium,UGX,157.8026,0.0424,3726.14045997085,
+Uganda,2023,Micro-insurance,class,Not split by class,gross_premium,UGX,50.6795,0.0136,3726.14045997085,
+Uganda,2023,Micro-insurance,total,Total,gross_premium,UGX,888.532,0.2385,3726.14045997085,
+Uganda,2023,Micro-insurance,insurer,GMI (micro-insurer),gross_premium,UGX,728.5593,0.1955,3726.14045997085,0.819958
+Uganda,2023,Micro-insurance,insurer,Turaco Micro Insurance,gross_premium,UGX,106.4027,0.0286,3726.14045997085,0.119751
+Uganda,2023,Micro-insurance,insurer,Edge Micro Insurance,gross_premium,UGX,53.57,0.0144,3726.14045997085,0.06029
+Uganda,2024,Non-life,class,Health & medical,gross_premium,UGX,223816.0996,59.5689,3757.2625354215,
+Uganda,2024,Non-life,class,Motor,gross_premium,UGX,206943.1432,55.0782,3757.2625354215,
+Uganda,2024,Non-life,class,Fire,gross_premium,UGX,174056.0394,46.3252,3757.2625354215,
+Uganda,2024,Non-life,class,Personal accident,gross_premium,UGX,77501.6548,20.6272,3757.2625354215,
+Uganda,2024,Non-life,class,Miscellaneous,gross_premium,UGX,64938.0995,17.2834,3757.2625354215,
+Uganda,2024,Non-life,class,Engineering,gross_premium,UGX,52165.1359,13.8838,3757.2625354215,
+Uganda,2024,Non-life,class,Liability,gross_premium,UGX,41086.6105,10.9353,3757.2625354215,
+Uganda,2024,Non-life,class,Marine & aviation,gross_premium,UGX,32406.2794,8.625,3757.2625354215,
+Uganda,2024,Non-life,class,Theft / burglary,gross_premium,UGX,22424.9217,5.9684,3757.2625354215,
+Uganda,2024,Non-life,class,Workers' compensation,gross_premium,UGX,17712.0405,4.7141,3757.2625354215,
+Uganda,2024,Non-life,class,Bonds,gross_premium,UGX,12889.9825,3.4307,3757.2625354215,
+Uganda,2024,Non-life,class,Agriculture,gross_premium,UGX,11363.2251,3.0243,3757.2625354215,
+Uganda,2024,Non-life,class,Energy,gross_premium,UGX,78.4959,0.0209,3757.2625354215,
+Uganda,2024,Non-life,class,Not split by class,gross_premium,UGX,39129.2856,10.4143,3757.2625354215,
+Uganda,2024,Non-life,total,Total,gross_premium,UGX,976511.0136,259.8996,3757.2625354215,
+Uganda,2024,Non-life,insurer,SanlamAllianz General Insurance Uganda,gross_premium,UGX,201149.6879,53.5362,3757.2625354215,0.205988
+Uganda,2024,Non-life,insurer,Old Mutual General Insurance Uganda,gross_premium,UGX,184969.8231,49.2299,3757.2625354215,0.189419
+Uganda,2024,Non-life,insurer,Jubilee Health Insurance Uganda,gross_premium,UGX,107106.3138,28.5065,3757.2625354215,0.109683
+Uganda,2024,Non-life,insurer,Britam Insurance Uganda,gross_premium,UGX,82176.594,21.8714,3757.2625354215,0.084153
+Uganda,2024,Non-life,insurer,ICEA Lion General Insurance Uganda,gross_premium,UGX,48474.358,12.9015,3757.2625354215,0.04964
+Uganda,2024,Non-life,insurer,Goldstar Insurance,gross_premium,UGX,44429.8001,11.825,3757.2625354215,0.045499
+Uganda,2024,Non-life,insurer,Liberty General Insurance Uganda,gross_premium,UGX,39055.146,10.3946,3757.2625354215,0.039995
+Uganda,2024,Non-life,insurer,MUA Insurance Uganda,gross_premium,UGX,36129.354,9.6159,3757.2625354215,0.036998
+Uganda,2024,Non-life,insurer,NIC General Insurance (National Insurance Corporation),gross_premium,UGX,34198.1572,9.1019,3757.2625354215,0.035021
+Uganda,2024,Non-life,insurer,Alliance Africa General Insurance,gross_premium,UGX,33598.9565,8.9424,3757.2625354215,0.034407
+Uganda,2024,Non-life,insurer,GA Insurance Uganda,gross_premium,UGX,31930.911,8.4985,3757.2625354215,0.032699
+Uganda,2024,Non-life,insurer,APA Insurance Uganda,gross_premium,UGX,30809.3472,8.1999,3757.2625354215,0.03155
+Uganda,2024,Non-life,insurer,Mayfair Insurance Uganda,gross_premium,UGX,28193.8904,7.5038,3757.2625354215,0.028872
+Uganda,2024,Non-life,insurer,Statewide Insurance (SWICO),gross_premium,UGX,19953.8075,5.3107,3757.2625354215,0.020434
+Uganda,2024,Non-life,insurer,CIC General Insurance Uganda,gross_premium,UGX,15584.4718,4.1478,3757.2625354215,0.015959
+Uganda,2024,Non-life,insurer,Excel Insurance,gross_premium,UGX,12276.607,3.2674,3757.2625354215,0.012572
+Uganda,2024,Non-life,insurer,TransAfrica Assurance,gross_premium,UGX,11145.651,2.9664,3757.2625354215,0.011414
+Uganda,2024,Non-life,insurer,Pax Insurance,gross_premium,UGX,10687.055,2.8444,3757.2625354215,0.010944
+Uganda,2024,Non-life,insurer,First Insurance Company (FICO),gross_premium,UGX,4641.0823,1.2352,3757.2625354215,0.004753
+Uganda,2024,Life,class,Individual life,gross_premium,UGX,379226.3492,100.9316,3757.2625354215,
+Uganda,2024,Life,class,Health / medical,gross_premium,UGX,131102.5389,34.8931,3757.2625354215,
+Uganda,2024,Life,class,"Deposit admin, unit & non-linked",gross_premium,UGX,97611.6375,25.9795,3757.2625354215,
+Uganda,2024,Life,class,Group credit,gross_premium,UGX,81872.2156,21.7904,3757.2625354215,
+Uganda,2024,Life,class,Group life,gross_premium,UGX,48022.8144,12.7813,3757.2625354215,
+Uganda,2024,Life,class,Annuities & personal pensions,gross_premium,UGX,5102.489,1.358,3757.2625354215,
+Uganda,2024,Life,total,Total,gross_premium,UGX,742938.0446,197.7339,3757.2625354215,
+Uganda,2024,Life,insurer,Prudential Assurance Uganda,gross_premium,UGX,196295.618,52.2443,3757.2625354215,0.264215
+Uganda,2024,Life,insurer,Old Mutual Life Assurance Uganda,gross_premium,UGX,133321.18,35.4836,3757.2625354215,0.179451
+Uganda,2024,Life,insurer,ICEA Lion Life Assurance Uganda,gross_premium,UGX,132755.1615,35.3329,3757.2625354215,0.178689
+Uganda,2024,Life,insurer,Jubilee Life Insurance Uganda,gross_premium,UGX,114828.6394,30.5618,3757.2625354215,0.15456
+Uganda,2024,Life,insurer,SanlamAllianz Life Insurance Uganda,gross_premium,UGX,80486.192,21.4215,3757.2625354215,0.108335
+Uganda,2024,Life,insurer,Liberty Life Assurance Uganda,gross_premium,UGX,68102.3457,18.1255,3757.2625354215,0.091666
+Uganda,2024,Life,insurer,CIC Africa Life Assurance Uganda,gross_premium,UGX,15254.239,4.0599,3757.2625354215,0.020532
+Uganda,2024,Life,insurer,NIC Life Assurance Uganda,gross_premium,UGX,1894.669,0.5043,3757.2625354215,0.00255
+Uganda,2024,Health maintenance organisations,class,Health / medical,gross_premium,UGX,69895.9981,18.6029,3757.2625354215,
+Uganda,2024,Health maintenance organisations,total,Total,gross_premium,UGX,69895.9981,18.6029,3757.2625354215,
+Uganda,2024,Health maintenance organisations,insurer,AAR Insurance Uganda,gross_premium,UGX,47026.5919,12.5162,3757.2625354215,0.672808
+Uganda,2024,Health maintenance organisations,insurer,Case Med Care,gross_premium,UGX,22869.4063,6.0867,3757.2625354215,0.327192
+Uganda,2024,Micro-insurance,class,Individual life,gross_premium,UGX,551.9775,0.1469,3757.2625354215,
+Uganda,2024,Micro-insurance,class,Group life,gross_premium,UGX,386.5014,0.1029,3757.2625354215,
+Uganda,2024,Micro-insurance,class,Funeral,gross_premium,UGX,103.0288,0.0274,3757.2625354215,
+Uganda,2024,Micro-insurance,class,Not split by class,gross_premium,UGX,445.8626,0.1187,3757.2625354215,
+Uganda,2024,Micro-insurance,total,Total,gross_premium,UGX,1487.3703,0.3959,3757.2625354215,
+Uganda,2024,Micro-insurance,insurer,GMI (micro-insurer),gross_premium,UGX,548.8913,0.1461,3757.2625354215,0.369035
+Uganda,2024,Micro-insurance,insurer,Turaco Micro Insurance,gross_premium,UGX,451.3815,0.1201,3757.2625354215,0.303476
+Uganda,2024,Micro-insurance,insurer,Padre Pio Micro Insurance,gross_premium,UGX,365.6989,0.0973,3757.2625354215,0.245869
+Uganda,2024,Micro-insurance,insurer,Edge Micro Insurance,gross_premium,UGX,100.596,0.0268,3757.2625354215,0.067633
+Uganda,2024,Micro-insurance,insurer,Core Micro Insurance,gross_premium,UGX,20.8025,0.0055,3757.2625354215,0.013986
+Uganda,2025,Non-life,class,Fire,gross_premium,UGX,199054.9248,55.2471,3602.98994206813,
+Uganda,2025,Non-life,class,Motor,gross_premium,UGX,166302.8218,46.1569,3602.98994206813,
+Uganda,2025,Non-life,class,Health & medical,gross_premium,UGX,162656.2381,45.1448,3602.98994206813,
+Uganda,2025,Non-life,class,Engineering,gross_premium,UGX,90631.1471,25.1544,3602.98994206813,
+Uganda,2025,Non-life,class,Personal accident,gross_premium,UGX,71864.8363,19.9459,3602.98994206813,
+Uganda,2025,Non-life,class,Miscellaneous,gross_premium,UGX,71776.1959,19.9213,3602.98994206813,
+Uganda,2025,Non-life,class,Marine & aviation,gross_premium,UGX,29544.9217,8.2001,3602.98994206813,
+Uganda,2025,Non-life,class,Liability,gross_premium,UGX,25543.9589,7.0897,3602.98994206813,
+Uganda,2025,Non-life,class,Theft / burglary,gross_premium,UGX,23515.8258,6.5268,3602.98994206813,
+Uganda,2025,Non-life,class,Workers' compensation,gross_premium,UGX,17555.4255,4.8725,3602.98994206813,
+Uganda,2025,Non-life,class,Bonds,gross_premium,UGX,16877.6886,4.6844,3602.98994206813,
+Uganda,2025,Non-life,class,Agriculture,gross_premium,UGX,8893.1209,2.4683,3602.98994206813,
+Uganda,2025,Non-life,class,Energy,gross_premium,UGX,232.153,0.0644,3602.98994206813,
+Uganda,2025,Non-life,class,Not split by class,gross_premium,UGX,117085.7876,32.4968,3602.98994206813,
+Uganda,2025,Non-life,total,Total,gross_premium,UGX,1001535.046,277.9733,3602.98994206813,
+Uganda,2025,Non-life,insurer,SanlamAllianz General Insurance Uganda,gross_premium,UGX,209466.6991,58.1369,3602.98994206813,0.209146
+Uganda,2025,Non-life,insurer,Old Mutual General Insurance Uganda,gross_premium,UGX,207179.8635,57.5022,3602.98994206813,0.206862
+Uganda,2025,Non-life,insurer,Britam Insurance Uganda,gross_premium,UGX,85095.695,23.6181,3602.98994206813,0.084965
+Uganda,2025,Non-life,insurer,ICEA Lion General Insurance Uganda,gross_premium,UGX,61050.6057,16.9444,3602.98994206813,0.060957
+Uganda,2025,Non-life,insurer,Goldstar Insurance,gross_premium,UGX,53192.1759,14.7633,3602.98994206813,0.053111
+Uganda,2025,Non-life,insurer,AAR Insurance Uganda,gross_premium,UGX,49227.4807,13.663,3602.98994206813,0.049152
+Uganda,2025,Non-life,insurer,Liberty General Insurance Uganda,gross_premium,UGX,45333.8635,12.5823,3602.98994206813,0.045264
+Uganda,2025,Non-life,insurer,Alliance Africa General Insurance,gross_premium,UGX,42337.2934,11.7506,3602.98994206813,0.042272
+Uganda,2025,Non-life,insurer,GA Insurance Uganda,gross_premium,UGX,40034.493,11.1115,3602.98994206813,0.039973
+Uganda,2025,Non-life,insurer,MUA Insurance Uganda,gross_premium,UGX,37377.998,10.3742,3602.98994206813,0.037321
+Uganda,2025,Non-life,insurer,APA Insurance Uganda,gross_premium,UGX,35635.6318,9.8906,3602.98994206813,0.035581
+Uganda,2025,Non-life,insurer,Mayfair Insurance Uganda,gross_premium,UGX,31186.042,8.6556,3602.98994206813,0.031138
+Uganda,2025,Non-life,insurer,NIC General Insurance (National Insurance Corporation),gross_premium,UGX,30328.6487,8.4176,3602.98994206813,0.030282
+Uganda,2025,Non-life,insurer,Statewide Insurance (SWICO),gross_premium,UGX,20394.916,5.6606,3602.98994206813,0.020364
+Uganda,2025,Non-life,insurer,CIC General Insurance Uganda,gross_premium,UGX,12569.8196,3.4887,3602.98994206813,0.012551
+Uganda,2025,Non-life,insurer,Pax Insurance,gross_premium,UGX,11706.665,3.2492,3602.98994206813,0.011689
+Uganda,2025,Non-life,insurer,TransAfrica Assurance,gross_premium,UGX,11645.549,3.2322,3602.98994206813,0.011628
+Uganda,2025,Non-life,insurer,Excel Insurance,gross_premium,UGX,10700.506,2.9699,3602.98994206813,0.010684
+Uganda,2025,Non-life,insurer,Mirai General Insurance,gross_premium,UGX,7071.1,1.9626,3602.98994206813,0.00706
+Uganda,2025,Life,class,Individual life,gross_premium,UGX,457370.0106,126.9418,3602.98994206813,
+Uganda,2025,Life,class,Health / medical,gross_premium,UGX,267305.0312,74.1898,3602.98994206813,
+Uganda,2025,Life,class,"Deposit admin, unit & non-linked",gross_premium,UGX,100545.3358,27.9061,3602.98994206813,
+Uganda,2025,Life,class,Group credit,gross_premium,UGX,91749.2771,25.4648,3602.98994206813,
+Uganda,2025,Life,class,Group life,gross_premium,UGX,51077.2323,14.1763,3602.98994206813,
+Uganda,2025,Life,class,Annuities & personal pensions,gross_premium,UGX,11681.0818,3.2421,3602.98994206813,
+Uganda,2025,Life,total,Total,gross_premium,UGX,979727.9689,271.9208,3602.98994206813,
+Uganda,2025,Life,insurer,Jubilee Life Insurance Uganda,gross_premium,UGX,253826.9977,70.449,3602.98994206813,0.259079
+Uganda,2025,Life,insurer,Prudential Assurance Uganda,gross_premium,UGX,234866.942,65.1867,3602.98994206813,0.239727
+Uganda,2025,Life,insurer,ICEA Lion Life Assurance Uganda,gross_premium,UGX,197053.5915,54.6917,3602.98994206813,0.201131
+Uganda,2025,Life,insurer,Old Mutual Life Assurance Uganda,gross_premium,UGX,115707.572,32.1143,3602.98994206813,0.118102
+Uganda,2025,Life,insurer,Liberty Life Assurance Uganda,gross_premium,UGX,83102.9993,23.065,3602.98994206813,0.084823
+Uganda,2025,Life,insurer,SanlamAllianz Life Insurance Uganda,gross_premium,UGX,77900.099,21.621,3602.98994206813,0.079512
+Uganda,2025,Life,insurer,CIC Africa Life Assurance Uganda,gross_premium,UGX,14440.5304,4.0079,3602.98994206813,0.014739
+Uganda,2025,Life,insurer,NIC Life Assurance Uganda,gross_premium,UGX,1637.067,0.4544,3602.98994206813,0.001671
+Uganda,2025,Life,insurer,Britam Life Assurance Uganda,gross_premium,UGX,1192.17,0.3309,3602.98994206813,0.001217
+Uganda,2025,Health maintenance organisations,class,Health / medical,gross_premium,UGX,30059.5979,8.343,3602.98994206813,
+Uganda,2025,Health maintenance organisations,total,Total,gross_premium,UGX,30059.5979,8.343,3602.98994206813,
+Uganda,2025,Health maintenance organisations,insurer,Case Med Care,gross_premium,UGX,30059.5979,8.343,3602.98994206813,1.0
+Uganda,2025,Micro-insurance,class,Individual life,gross_premium,UGX,4895.8815,1.3588,3602.98994206813,
+Uganda,2025,Micro-insurance,class,Group life,gross_premium,UGX,1620.4288,0.4497,3602.98994206813,
+Uganda,2025,Micro-insurance,class,Funeral,gross_premium,UGX,159.0735,0.0442,3602.98994206813,
+Uganda,2025,Micro-insurance,class,Not split by class,gross_premium,UGX,658.6142,0.1828,3602.98994206813,
+Uganda,2025,Micro-insurance,total,Total,gross_premium,UGX,7333.998,2.0355,3602.98994206813,
+Uganda,2025,Micro-insurance,insurer,Turaco Micro Insurance,gross_premium,UGX,4795.2855,1.3309,3602.98994206813,0.653843
+Uganda,2025,Micro-insurance,insurer,Padre Pio Micro Insurance,gross_premium,UGX,1620.4288,0.4497,3602.98994206813,0.220948
+Uganda,2025,Micro-insurance,insurer,GMI (micro-insurer),gross_premium,UGX,817.6877,0.2269,3602.98994206813,0.111493
+Uganda,2025,Micro-insurance,insurer,Edge Micro Insurance,gross_premium,UGX,100.596,0.0279,3602.98994206813,0.013716
+Uganda,2025,Micro-insurance,insurer,Core Micro Insurance,gross_premium,UGX,0.0,0.0,3602.98994206813,0.0

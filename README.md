@@ -2,6 +2,8 @@
 
 Company-level quarterly panel of Uganda's insurance industry: **life, non-life (general), HMOs and micro-insurers**. It is rebuilt from the Insurance Regulatory Authority of Uganda's (IRA) quarterly *Industry Performance – Life and Non-life* workbooks, Q3 2017 to the latest quarter. It is the Uganda instance of the pan-African insurance dataset and follows the approach of the Kenya repo.
 
+**Country profile:** [COUNTRY_PROFILE.md](COUNTRY_PROFILE.md) has the main indicators, premium by class and every insurer's premium for the latest two years, in local currency and US dollars. The explorer's Country profile page shows the same for every year, and `data/processed/country_profile.csv` holds the table. Rebuild with `python tools/country_profile.py`.
+
 ## What is in it
 
 | Path | What |

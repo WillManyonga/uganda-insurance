@@ -44,6 +44,7 @@ section[hidden]{display:none}.wide{grid-column:1/-1}
 details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin-top:8px}
 .flag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:10px;background:var(--surface-2);border:1px solid var(--border);color:var(--text-secondary)}
 ul.notes{margin:6px 0 0;padding-left:18px;color:var(--text-secondary);font-size:12px}
+.bar.pf label:not(:has(#ctry)),.bar.pf:not(:has(#ctry)),.bar.pf + #pflag{display:none}#tab-country a{color:var(--series-1)}
 </style>
 </head>
 <body>
@@ -53,6 +54,7 @@ ul.notes{margin:6px 0 0;padding-left:18px;color:var(--text-secondary);font-size:
 
 <nav class="tabs" role="tablist" id="tabs">
   <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+  <button role="tab" data-tab="country" aria-selected="false">Country profile</button>
   <button role="tab" data-tab="claims" aria-selected="false">Claims by business line</button>
   <button role="tab" data-tab="share" aria-selected="false">Market share</button>
   <button role="tab" data-tab="mix" aria-selected="false">Business mix</button>
@@ -76,6 +78,8 @@ ul.notes{margin:6px 0 0;padding-left:18px;color:var(--text-secondary);font-size:
   <label>Companies shown<select id="topn"><option>10</option><option>15</option><option value="99">All</option></select></label>
 </div>
 <p class="note" id="pflag" style="margin:-10px 0 14px"></p>
+
+<section id="tab-country" hidden></section>
 
 <section id="tab-overview">
 <div class="tiles" id="tiles"></div>
@@ -169,6 +173,7 @@ ul.notes{margin:6px 0 0;padding-left:18px;color:var(--text-secondary);font-size:
 
 <div class="tip" id="tip"></div>
 </div>
+<script src="profile.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

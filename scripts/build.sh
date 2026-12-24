@@ -6,3 +6,4 @@ export PYTHONPATH=src
 python -m ugins.extract
 python -m ugins.panel
 python -m ugins.views
+python tools/country_profile.py
