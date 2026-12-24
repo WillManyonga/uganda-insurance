@@ -1,6 +1,6 @@
 # Uganda: insurance market profile, 2025
 
-Built from the Insurance Regulatory Authority's quarterly industry statistics (year to December, unaudited). Every other year, with the same tables, is on the explorer's **Country profile** page: 
+Built from the Insurance Regulatory Authority's quarterly industry statistics (year to December, unaudited). Every other year, with the same tables, is on the explorer's **Country profile** page: https://claude.ai/artifact/1dkiubCXwvxZquTdBNuR85
 
 ## Main indicators
 
