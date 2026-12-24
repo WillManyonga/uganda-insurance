@@ -292,9 +292,9 @@ function notes() {
 }
 
 // ---------- wiring ----------
-const DRAW = { overview, country, register, claims, share, mix, profile, uw, registry, notes };
+const DRAW = { overview, country, licensed: regInsurers, firms: regFirms, claims, share, mix, profile, uw, registry, notes };
 let tab = "overview";
-function render() { periodFlag(); document.querySelector("#tabs + .bar").classList.toggle("pf", ["country", "register"].includes(tab)); DRAW[tab]() }
+function render() { periodFlag(); document.querySelector("#tabs + .bar").classList.toggle("pf", ["country", "licensed", "firms"].includes(tab)); DRAW[tab]() }
 fetch("data/uganda.json").then(r => r.json()).then(d => {
   D = d; ROOT = document.querySelector(".viz-root"); d.periods.forEach((p, i) => PI[p] = i);
   for (const [g, s, p, l, m, v] of d.rows) V.set(key(d.segments[g], d.stream_ids[s], d.periods[p], d.lines[l], d.measures[m]), v);
