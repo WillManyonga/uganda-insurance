@@ -2,7 +2,7 @@ iso3,segment,pattern,entity
 UGA,,^(chartis|aig)\b,AIG Uganda
 UGA,non_life,insurance company of east africa|^icea (general|lion general),ICEA Lion General Insurance Uganda
 UGA,life,^icea,ICEA Lion Life Assurance Uganda
-UGA,non_life,^(niko|sanlam uganda general|sanlam general),Sanlam General Insurance (formerly NIKO)
+UGA,non_life,^(niko|sanlam uganda general|sanlam general),SanlamAllianz General Insurance Uganda
 UGA,non_life,^sanlam ?allianz general,SanlamAllianz General Insurance Uganda
 UGA,life,^sanlam,SanlamAllianz Life Insurance Uganda
 UGA,life,^(uap|old mutual),Old Mutual Life Assurance Uganda
